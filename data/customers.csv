@@ -1,0 +1,1001 @@
+CustomerID,FullName,Age,Income,BranchID,JoinDate,Gender,MaritalStatus,Occupation,EducationLevel,EmploymentStatus
+1,Lydia Odhiambo,43,45118,9,19/04/2015,Female,Married,Driver,Bachelor Degree,Self-Employed
+2,Lucy Mwangi,24,59357,3,13/02/2018,Female,Divorced,Trader,High School,Employed
+3,Paul Cheruiyot,56,77688,2,31/05/2017,Male,Widowed,Farmer,Certificate,Employed
+4,Esther Wairimu,31,35771,5,03/07/2024,Male,Widowed,Mechanic,Primary,Employed
+5,Janet Onyango,40,15553,2,29/11/2025,Female,Divorced,Business Owner,High School,Employed
+6,James Otieno,47,19646,4,25/11/2022,Female,Single,Nurse,Primary,Employed
+7,Peter Karanja,27,21007,6,06/04/2019,Male,Divorced,Civil Servant,High School,Employed
+8,Peter Wanjiku,30,70166,10,08/07/2022,Male,Married,Engineer,Diploma,Employed
+9,Peter Nyambura,31,52394,4,04/04/2019,Female,Single,Nurse,Primary,Self-Employed
+10,Samuel Onyango,30,86548,5,11/01/2024,Male,Married,Business Owner,Masters Degree,Employed
+11,Dennis Auma,30,148950,7,12/07/2018,Female,Married,Trader,High School,Employed
+12,Beatrice Nyambura,31,48858,9,07/10/2017,Female,Widowed,Business Owner,Diploma,Unemployed
+13,Joy Kamau,47,23564,9,22/01/2019,Female,Single,Teacher,Primary,Employed
+14,Stephen Njeri,71,100326,7,18/09/2016,Male,Widowed,Accountant,Bachelor Degree,Employed
+15,Michael Kiprono,46,54329,9,01/04/2020,Male,Single,Clerk,Bachelor Degree,Employed
+16,Peter Cheruiyot,25,18958,2,03/06/2023,Female,Widowed,Engineer,Diploma,Employed
+17,Beatrice Kiprono,32,92436,9,14/01/2015,Male,Single,Clerk,Certificate,Employed
+18,Stephen Kibet,24,53138,10,09/06/2024,Male,Married,Civil Servant,High School,Self-Employed
+19,Paul Kibet,29,70756,1,18/01/2021,Female,Widowed,Teacher,Primary,Employed
+20,Esther Wafula,44,83503,4,02/06/2025,Male,Married,Business Owner,Primary,Self-Employed
+21,Beatrice Auma,27,40719,2,17/12/2015,Male,Married,Clerk,Diploma,Self-Employed
+22,Lydia Njeri,19,94824,5,14/08/2025,Female,Married,Mechanic,Masters Degree,Employed
+23,Dennis Wafula,24,23915,7,26/09/2022,Female,Widowed,Mechanic,Diploma,Self-Employed
+24,Joy Mutua,48,58567,2,10/05/2016,Female,Single,Business Owner,Bachelor Degree,Employed
+25,Eric Mutua,42,33287,1,31/07/2017,Male,Single,Nurse,Primary,Self-Employed
+26,Mercy Cheruiyot,55,60048,2,25/02/2025,Male,Divorced,Clerk,Diploma,Employed
+27,Lydia Kamau,18,80269,10,27/05/2017,Female,Married,Driver,Diploma,Employed
+28,Faith Achieng,20,91628,7,18/02/2017,Female,Widowed,Accountant,Diploma,Employed
+29,Beatrice Otieno,35,60734,2,08/09/2024,Male,Widowed,Doctor,Certificate,Employed
+30,Alice Achieng,28,76590,4,24/12/2023,Male,Married,Mechanic,Diploma,Employed
+31,Ruth Njeri,28,36277,5,28/07/2016,Female,Married,Farmer,Diploma,Unemployed
+32,Alice Nyambura,44,98214,2,23/01/2024,Male,Single,Farmer,High School,Self-Employed
+33,Ruth Auma,31,66700,8,12/11/2016,Male,Widowed,Teacher,High School,Self-Employed
+34,Brian Onyango,54,54466,5,02/04/2019,Female,Divorced,Accountant,Masters Degree,Self-Employed
+35,Beatrice Nyambura,29,40271,8,26/09/2025,Male,Married,Trader,High School,Employed
+36,Mercy Omondi,53,41143,9,11/11/2025,Male,Divorced,Teacher,Primary,Self-Employed
+37,Caroline Kibet,38,42584,9,20/07/2021,Male,Single,Mechanic,Primary,Employed
+38,Grace Wanjiku,33,41213,10,19/07/2024,Male,Married,Accountant,Primary,Employed
+39,Felix Omondi,36,62469,4,23/07/2025,Male,Single,Accountant,Masters Degree,Employed
+40,Eric Kibet,26,113820,6,18/07/2021,Female,Married,Clerk,Masters Degree,Unemployed
+41,Joy Kiprono,18,48247,7,10/07/2018,Male,Divorced,Driver,Certificate,Employed
+42,Paul Wanjiku,39,37813,1,02/06/2025,Female,Single,Farmer,Bachelor Degree,Employed
+43,Michael Kiprono,35,58743,3,23/05/2017,Female,Single,Nurse,Certificate,Employed
+44,Grace Karanja,42,48804,9,13/03/2018,Female,Single,Clerk,Bachelor Degree,Employed
+45,Janet Achieng,51,76969,3,11/05/2018,Female,Single,Farmer,Masters Degree,Employed
+46,Kevin Kiprono,28,112466,5,16/03/2021,Male,Divorced,Nurse,Masters Degree,Self-Employed
+47,Alice Kiprono,45,182457,9,10/02/2022,Female,Divorced,Teacher,Primary,Employed
+48,Ruth Kiprono,32,85297,1,11/02/2022,Male,Divorced,Engineer,Masters Degree,Employed
+49,Peter Njeri,39,36239,8,27/12/2025,Female,Single,Farmer,Primary,Self-Employed
+50,Felix Kamau,38,39366,9,06/08/2025,Male,Divorced,Business Owner,Bachelor Degree,Employed
+51,Ruth Kamau,25,65130,1,29/08/2016,Female,Divorced,Teacher,Certificate,Self-Employed
+52,Susan Mutua,45,44508,2,10/05/2017,Female,Widowed,Business Owner,Masters Degree,Employed
+53,Janet Mutua,28,40407,3,25/09/2016,Male,Widowed,Teacher,High School,Unemployed
+54,Janet Cheruiyot,33,68437,7,05/04/2023,Male,Divorced,Engineer,Masters Degree,Self-Employed
+55,David Otieno,40,107396,8,18/03/2016,Male,Married,Driver,Certificate,Employed
+56,George Mutua,34,43324,4,04/06/2018,Male,Married,Accountant,Certificate,Self-Employed
+57,Alice Wanjiku,41,78361,5,15/02/2018,Female,Widowed,Clerk,Bachelor Degree,Employed
+58,Brian Achieng,53,29135,5,18/09/2018,Male,Divorced,Teacher,Primary,Self-Employed
+59,Ruth Maina,41,60347,6,09/09/2021,Female,Single,Accountant,Bachelor Degree,Self-Employed
+60,Peter Otieno,40,81506,7,17/02/2017,Male,Married,Civil Servant,Diploma,Employed
+61,Susan Cheruiyot,41,31932,10,14/10/2015,Female,Single,Doctor,Certificate,Employed
+62,Ann Chebet,40,23620,6,08/09/2020,Female,Divorced,Mechanic,High School,Self-Employed
+63,Ruth Onyango,23,72688,3,24/02/2017,Female,Widowed,Mechanic,Primary,Self-Employed
+64,Ann Odhiambo,28,24878,7,29/05/2018,Female,Widowed,Driver,Diploma,Self-Employed
+65,Dennis Kibet,49,62797,8,30/07/2022,Male,Single,Trader,Bachelor Degree,Self-Employed
+66,Stephen Wairimu,27,53504,6,12/06/2022,Male,Married,Clerk,Certificate,Employed
+67,Lucy Odhiambo,27,30046,3,09/07/2017,Male,Single,Nurse,Diploma,Unemployed
+68,Alice Wanjiku,48,42456,8,08/11/2021,Female,Married,Doctor,Masters Degree,Self-Employed
+69,Caroline Onyango,38,117256,4,22/04/2019,Male,Single,Farmer,Diploma,Employed
+70,Grace Kibet,21,48015,8,15/06/2017,Male,Married,Farmer,Diploma,Self-Employed
+71,Lucy Karanja,25,65478,9,30/06/2016,Female,Widowed,Business Owner,Masters Degree,Unemployed
+72,Michael Chebet,36,76435,9,01/01/2025,Female,Married,Doctor,Diploma,Unemployed
+73,Peter Mutua,27,19753,5,18/01/2020,Female,Married,Trader,Diploma,Self-Employed
+74,Daniel Wafula,26,36034,4,14/11/2015,Female,Divorced,Civil Servant,Bachelor Degree,Employed
+75,Kevin Kamau,40,61771,4,27/11/2015,Female,Married,Doctor,High School,Employed
+76,Ruth Chebet,40,30171,6,21/09/2015,Female,Widowed,Teacher,High School,Unemployed
+77,Ruth Onyango,38,24691,10,04/05/2024,Male,Widowed,Driver,Primary,Self-Employed
+78,Esther Wafula,48,92940,7,28/07/2025,Female,Married,Driver,High School,Self-Employed
+79,Ruth Auma,21,27925,1,22/01/2018,Female,Divorced,Clerk,Masters Degree,Self-Employed
+80,David Njeri,41,57200,8,14/12/2023,Male,Single,Accountant,Bachelor Degree,Unemployed
+81,Susan Mwangi,44,494666,2,30/04/2021,Female,Married,Driver,High School,Self-Employed
+82,Peter Onyango,53,88691,6,25/07/2015,Male,Widowed,Civil Servant,Certificate,Self-Employed
+83,Felix Onyango,34,77294,5,15/07/2023,Female,Divorced,Farmer,Diploma,Employed
+84,Beatrice Nyambura,39,29332,1,21/03/2015,Female,Married,Clerk,Primary,Employed
+85,Stephen Otieno,65,15988,1,05/10/2023,Male,Married,Teacher,Bachelor Degree,Employed
+86,Joy Kamau,33,51437,8,16/09/2016,Male,Married,Driver,Masters Degree,Employed
+87,Paul Maina,32,94218,3,15/11/2017,Male,Married,Trader,Primary,Employed
+88,Brian Wafula,56,52951,10,28/06/2021,Female,Widowed,Doctor,High School,Employed
+89,Eric Mutua,29,55819,2,08/11/2015,Female,Single,Business Owner,Primary,Employed
+90,Lydia Chebet,66,148160,6,23/11/2018,Male,Divorced,Teacher,Diploma,Self-Employed
+91,Caroline Achieng,18,54823,7,22/03/2024,Female,Widowed,Doctor,High School,Self-Employed
+92,Grace Kibet,32,18007,5,19/11/2019,Female,Widowed,Accountant,Masters Degree,Employed
+93,Peter Cheruiyot,44,82409,4,23/08/2021,Male,Divorced,Driver,High School,Employed
+94,John Omondi,33,40509,10,01/06/2023,Female,Divorced,Teacher,Diploma,Employed
+95,Samuel Njeri,59,62504,8,17/07/2024,Male,Divorced,Trader,Certificate,Self-Employed
+96,Felix Wairimu,42,132033,5,19/02/2018,Male,Married,Farmer,High School,Self-Employed
+97,Ruth Auma,19,36660,9,28/01/2023,Male,Widowed,Clerk,Masters Degree,Employed
+98,John Mwangi,35,150723,2,03/07/2020,Female,Married,Accountant,Masters Degree,Employed
+99,Ann Omondi,18,26512,6,23/09/2017,Female,Divorced,Accountant,Masters Degree,Employed
+100,Samuel Maina,18,22468,8,04/03/2021,Female,Divorced,Trader,High School,Self-Employed
+101,Beatrice Odhiambo,32,53021,6,09/05/2016,Male,Married,Nurse,High School,Employed
+102,Caroline Kiprono,38,200545,10,14/04/2023,Female,Single,Nurse,Certificate,Self-Employed
+103,Esther Njeri,26,64683,5,20/07/2017,Male,Married,Trader,Primary,Employed
+104,Mercy Nyambura,35,50845,5,04/12/2025,Male,Widowed,Farmer,Primary,Employed
+105,Ann Auma,39,72931,8,09/06/2021,Female,Divorced,Engineer,Primary,Employed
+106,Alice Auma,30,173996,2,31/10/2017,Male,Widowed,Driver,Primary,Employed
+107,Stephen Otieno,36,69772,3,21/06/2021,Male,Divorced,Farmer,High School,Unemployed
+108,Lydia Chebet,32,55523,10,30/04/2016,Male,Widowed,Driver,Diploma,Employed
+109,Alice Omondi,30,81614,7,02/05/2018,Female,Single,Business Owner,Masters Degree,Employed
+110,Paul Odhiambo,49,117187,4,11/02/2016,Female,Single,Engineer,High School,Self-Employed
+111,Lydia Wanjiku,47,71523,3,12/12/2016,Male,Widowed,Driver,Masters Degree,Employed
+112,Caroline Wafula,44,32013,1,29/08/2021,Male,Divorced,Doctor,Certificate,Self-Employed
+113,Alice Karanja,37,52596,2,19/11/2022,Male,Divorced,Clerk,Bachelor Degree,Employed
+114,Lucy Odhiambo,29,98436,7,01/06/2022,Male,Married,Clerk,High School,Unemployed
+115,Peter Kamau,35,94775,2,09/03/2025,Male,Married,Trader,Bachelor Degree,Self-Employed
+116,George Omondi,33,57352,5,26/05/2023,Female,Single,Driver,Masters Degree,Unemployed
+117,Daniel Onyango,53,49642,5,30/05/2018,Female,Widowed,Farmer,Bachelor Degree,Employed
+118,Felix Chebet,35,81828,6,13/06/2015,Female,Single,Farmer,High School,Employed
+119,Susan Omondi,41,45338,10,14/10/2025,Male,Divorced,Business Owner,Primary,Unemployed
+120,Paul Njeri,60,92886,8,23/07/2023,Female,Divorced,Engineer,Bachelor Degree,Employed
+121,Stephen Auma,25,23658,2,21/11/2019,Female,Divorced,Accountant,Certificate,Self-Employed
+122,Susan Achieng,47,73147,3,08/08/2018,Female,Widowed,Doctor,Diploma,Self-Employed
+123,Susan Onyango,37,28613,9,26/03/2018,Male,Widowed,Farmer,Certificate,Employed
+124,Samuel Achieng,18,141812,7,30/10/2017,Male,Widowed,Accountant,Primary,Self-Employed
+125,Michael Maina,28,40423,10,07/02/2017,Female,Widowed,Teacher,High School,Employed
+126,Lydia Kamau,45,110716,5,29/12/2017,Female,Widowed,Farmer,Primary,Employed
+127,Stephen Wairimu,40,36164,4,30/11/2025,Male,Divorced,Mechanic,Primary,Employed
+128,Ruth Wanjiku,44,82745,4,12/03/2021,Male,Widowed,Farmer,Masters Degree,Employed
+129,Kevin Auma,20,21068,5,01/05/2024,Female,Widowed,Driver,Diploma,Self-Employed
+130,John Nyambura,30,110864,3,25/09/2017,Female,Married,Business Owner,Bachelor Degree,Employed
+131,Felix Kamau,41,118802,2,15/05/2023,Female,Widowed,Civil Servant,Bachelor Degree,Employed
+132,George Mwangi,34,48886,5,30/12/2017,Female,Widowed,Engineer,Diploma,Employed
+133,Caroline Maina,41,29841,6,15/01/2021,Female,Widowed,Civil Servant,High School,Self-Employed
+134,Daniel Mutua,43,51705,10,31/12/2025,Female,Married,Accountant,Primary,Employed
+135,Beatrice Auma,46,38532,7,27/07/2018,Female,Married,Driver,Primary,Employed
+136,Michael Omondi,38,88442,6,01/06/2016,Male,Widowed,Farmer,Bachelor Degree,Unemployed
+137,John Mwangi,39,30828,3,18/03/2025,Female,Married,Farmer,Diploma,Unemployed
+138,Peter Cheruiyot,65,62550,10,07/10/2023,Female,Single,Civil Servant,Masters Degree,Self-Employed
+139,Lydia Onyango,63,30933,6,20/08/2024,Female,Single,Business Owner,Primary,Employed
+140,Stephen Wafula,36,88061,4,19/08/2017,Male,Widowed,Farmer,Masters Degree,Self-Employed
+141,Alice Achieng,27,34213,8,23/11/2022,Male,Divorced,Teacher,Primary,Employed
+142,Lucy Otieno,50,16546,5,21/08/2018,Female,Divorced,Accountant,High School,Employed
+143,Michael Chebet,42,151100,10,27/09/2017,Male,Married,Engineer,Primary,Employed
+144,Alice Onyango,44,87755,10,01/11/2021,Male,Widowed,Business Owner,High School,Employed
+145,John Kiprono,22,147101,8,09/08/2017,Female,Single,Driver,Certificate,Unemployed
+146,Lydia Njeri,37,41384,2,07/08/2022,Female,Divorced,Business Owner,Certificate,Self-Employed
+147,Ruth Kiprono,18,110450,8,02/03/2022,Female,Married,Accountant,Diploma,Unemployed
+148,Joy Onyango,41,57944,10,12/03/2016,Female,Divorced,Doctor,Certificate,Employed
+149,George Onyango,18,34213,5,31/03/2015,Male,Single,Business Owner,Masters Degree,Employed
+150,George Wafula,41,58771,4,27/07/2020,Female,Married,Clerk,High School,Unemployed
+151,Peter Kamau,38,50422,2,18/12/2021,Male,Divorced,Driver,Primary,Self-Employed
+152,Esther Kamau,34,18779,2,01/07/2021,Female,Divorced,Doctor,Diploma,Employed
+153,Dennis Kamau,39,66746,9,20/12/2016,Female,Divorced,Engineer,Certificate,Employed
+154,George Auma,50,123602,5,01/04/2025,Female,Single,Driver,Primary,Employed
+155,Paul Mutua,41,31285,7,30/07/2016,Female,Single,Accountant,Primary,Employed
+156,Lydia Achieng,39,124337,8,19/12/2017,Female,Divorced,Business Owner,Diploma,Self-Employed
+157,Stephen Maina,62,140533,2,22/03/2024,Male,Widowed,Teacher,Bachelor Degree,Self-Employed
+158,Lydia Cheruiyot,25,41711,10,30/11/2024,Male,Single,Clerk,Diploma,Employed
+159,Daniel Wafula,45,111433,7,13/03/2025,Male,Married,Teacher,Primary,Self-Employed
+160,Caroline Achieng,32,39919,2,31/05/2018,Male,Married,Accountant,Diploma,Employed
+161,Susan Nyambura,50,17064,7,28/02/2019,Male,Widowed,Clerk,Primary,Employed
+162,Caroline Wairimu,48,45150,7,07/05/2024,Female,Single,Doctor,Certificate,Employed
+163,John Karanja,56,51249,4,08/06/2017,Female,Single,Clerk,Certificate,Employed
+164,Felix Maina,49,59779,1,08/02/2021,Female,Divorced,Nurse,Primary,Unemployed
+165,Alice Karanja,18,47413,2,23/08/2025,Male,Single,Teacher,Certificate,Employed
+166,Kevin Omondi,37,62434,4,24/09/2017,Male,Married,Business Owner,High School,Employed
+167,Alice Mutua,22,73262,6,13/02/2024,Male,Single,Trader,High School,Employed
+168,Lydia Kiprono,24,65683,3,16/06/2016,Male,Single,Engineer,Primary,Employed
+169,Lucy Mutua,37,86949,10,07/01/2019,Female,Single,Engineer,Certificate,Self-Employed
+170,Kevin Chebet,32,36849,9,03/08/2015,Male,Single,Driver,Diploma,Employed
+171,Esther Kibet,31,30463,10,22/09/2023,Male,Widowed,Mechanic,High School,Employed
+172,Nancy Otieno,20,43698,9,08/08/2025,Female,Widowed,Clerk,Primary,Employed
+173,Caroline Onyango,61,50069,7,07/09/2015,Male,Widowed,Doctor,Diploma,Employed
+174,Felix Wanjiku,44,100990,6,29/10/2015,Male,Single,Engineer,Certificate,Employed
+175,Stephen Omondi,36,42933,9,01/01/2022,Female,Widowed,Business Owner,Bachelor Degree,Self-Employed
+176,John Kibet,29,69404,10,22/04/2018,Female,Single,Doctor,Primary,Employed
+177,Stephen Nyambura,34,15000,4,25/07/2024,Female,Widowed,Nurse,Diploma,Self-Employed
+178,George Karanja,30,15000,7,20/10/2018,Female,Single,Civil Servant,Diploma,Self-Employed
+179,Susan Kiprono,44,59086,6,04/07/2018,Male,Widowed,Farmer,Primary,Employed
+180,James Wanjiku,26,51415,7,29/04/2024,Male,Divorced,Engineer,Bachelor Degree,Employed
+181,Eric Nyambura,18,55385,9,03/09/2015,Female,Single,Accountant,Certificate,Employed
+182,Susan Chebet,35,47635,1,18/10/2024,Female,Divorced,Civil Servant,Primary,Employed
+183,Michael Odhiambo,30,25618,3,25/06/2021,Female,Married,Farmer,Certificate,Employed
+184,Lydia Maina,40,84654,2,24/06/2024,Female,Married,Accountant,Bachelor Degree,Self-Employed
+185,Paul Wairimu,37,119129,10,05/12/2025,Male,Divorced,Teacher,High School,Employed
+186,Daniel Wafula,66,90103,6,24/01/2018,Female,Single,Engineer,High School,Self-Employed
+187,Susan Onyango,25,43730,2,08/05/2021,Male,Single,Farmer,Masters Degree,Employed
+188,Dennis Onyango,54,22341,7,12/12/2020,Female,Divorced,Engineer,Certificate,Employed
+189,Beatrice Cheruiyot,21,68719,10,30/06/2018,Male,Single,Engineer,High School,Employed
+190,Nancy Otieno,32,33671,2,18/06/2023,Female,Widowed,Clerk,Diploma,Employed
+191,Nancy Karanja,30,29190,7,12/06/2020,Female,Married,Mechanic,Primary,Employed
+192,Ruth Achieng,18,73923,5,14/11/2018,Female,Divorced,Teacher,High School,Unemployed
+193,Nancy Otieno,35,28437,1,07/06/2019,Male,Divorced,Nurse,High School,Unemployed
+194,Peter Wafula,40,57765,6,28/07/2023,Male,Single,Driver,Masters Degree,Employed
+195,Grace Kamau,44,27267,7,30/10/2019,Male,Divorced,Farmer,Diploma,Unemployed
+196,Beatrice Otieno,62,129542,7,30/08/2024,Male,Widowed,Farmer,Certificate,Employed
+197,Ruth Omondi,30,69034,7,16/06/2021,Female,Divorced,Farmer,Diploma,Employed
+198,Samuel Njeri,41,15000,10,27/03/2015,Female,Divorced,Farmer,Diploma,Employed
+199,Faith Mutua,41,28492,7,21/06/2024,Female,Single,Accountant,Certificate,Employed
+200,Samuel Mutua,24,57563,6,13/05/2023,Male,Single,Mechanic,Masters Degree,Employed
+201,Michael Kibet,30,50434,4,12/04/2016,Female,Divorced,Doctor,Masters Degree,Employed
+202,Kevin Mutua,30,77354,2,21/02/2024,Male,Divorced,Nurse,High School,Self-Employed
+203,Kevin Wanjiku,44,116417,3,03/10/2021,Female,Widowed,Business Owner,Bachelor Degree,Employed
+204,Susan Omondi,18,26381,10,13/01/2020,Female,Divorced,Engineer,Diploma,Unemployed
+205,Caroline Karanja,42,34118,5,07/10/2015,Female,Single,Civil Servant,Bachelor Degree,Unemployed
+206,Ann Karanja,43,126510,8,31/10/2015,Male,Single,Civil Servant,Certificate,Self-Employed
+207,Stephen Wanjiku,42,38287,10,11/11/2015,Female,Widowed,Business Owner,Bachelor Degree,Employed
+208,Lucy Otieno,34,40480,8,13/09/2025,Male,Divorced,Business Owner,Diploma,Self-Employed
+209,Kevin Otieno,41,170286,8,15/08/2020,Male,Divorced,Doctor,Primary,Employed
+210,Stephen Njeri,34,86558,1,28/08/2020,Male,Widowed,Driver,Bachelor Degree,Self-Employed
+211,Nancy Njeri,18,26772,6,11/11/2020,Female,Divorced,Accountant,Diploma,Employed
+212,Samuel Wairimu,50,29551,1,08/09/2023,Female,Single,Civil Servant,Primary,Employed
+213,Susan Onyango,41,42982,5,04/04/2021,Female,Married,Civil Servant,Primary,Employed
+214,Susan Kamau,48,51915,6,14/07/2021,Female,Widowed,Engineer,Bachelor Degree,Self-Employed
+215,James Wafula,20,97367,9,13/12/2022,Female,Divorced,Engineer,Masters Degree,Employed
+216,George Kibet,44,103610,2,18/11/2022,Female,Divorced,Teacher,Certificate,Employed
+217,Grace Odhiambo,40,56893,6,19/06/2018,Female,Married,Nurse,High School,Employed
+218,James Wafula,24,30025,2,26/09/2016,Male,Divorced,Business Owner,High School,Self-Employed
+219,David Kamau,38,36805,3,12/09/2021,Male,Married,Doctor,Diploma,Self-Employed
+220,Ruth Maina,33,80618,4,28/06/2015,Female,Divorced,Doctor,Diploma,Self-Employed
+221,Lydia Mutua,34,27248,5,16/08/2017,Female,Married,Civil Servant,Masters Degree,Self-Employed
+222,Eric Karanja,32,35186,8,15/08/2025,Female,Widowed,Mechanic,Bachelor Degree,Self-Employed
+223,Grace Odhiambo,48,110567,10,11/09/2019,Male,Divorced,Teacher,Masters Degree,Self-Employed
+224,Alice Maina,18,58022,9,22/05/2020,Male,Single,Trader,Primary,Employed
+225,Grace Kiprono,18,120285,8,23/07/2023,Male,Widowed,Farmer,High School,Employed
+226,John Maina,40,239460,1,28/02/2024,Female,Single,Accountant,Bachelor Degree,Self-Employed
+227,Joy Onyango,39,75770,2,12/03/2019,Female,Married,Teacher,Certificate,Self-Employed
+228,Faith Cheruiyot,40,63912,3,09/06/2025,Male,Single,Trader,Diploma,Employed
+229,George Kamau,60,109891,8,22/10/2022,Female,Single,Farmer,Primary,Employed
+230,Dennis Kamau,40,52055,9,14/11/2017,Female,Single,Trader,High School,Unemployed
+231,Faith Otieno,26,45457,4,18/05/2018,Female,Widowed,Farmer,Primary,Unemployed
+232,Felix Auma,68,67129,10,20/05/2024,Male,Married,Doctor,High School,Employed
+233,Ruth Mwangi,36,37944,10,08/04/2018,Female,Married,Business Owner,Diploma,Self-Employed
+234,Susan Wanjiku,48,15000,9,06/02/2017,Female,Single,Mechanic,Bachelor Degree,Unemployed
+235,Lucy Kibet,22,22537,9,09/09/2020,Male,Widowed,Driver,Primary,Self-Employed
+236,David Maina,19,41921,5,16/02/2022,Male,Divorced,Farmer,Certificate,Employed
+237,Beatrice Achieng,35,41621,10,14/09/2017,Female,Married,Teacher,Certificate,Employed
+238,Samuel Njeri,47,44608,8,14/02/2021,Female,Married,Engineer,Primary,Employed
+239,Paul Karanja,60,96368,1,11/01/2023,Female,Married,Teacher,High School,Employed
+240,Mercy Cheruiyot,25,66836,5,07/12/2024,Female,Widowed,Trader,Primary,Unemployed
+241,Stephen Odhiambo,34,25237,5,13/06/2023,Female,Single,Clerk,Certificate,Employed
+242,Faith Maina,38,53903,7,24/01/2018,Female,Widowed,Accountant,Certificate,Employed
+243,Grace Auma,38,48316,8,02/12/2025,Female,Divorced,Farmer,Masters Degree,Employed
+244,James Chebet,36,53799,10,05/10/2019,Male,Divorced,Civil Servant,Primary,Employed
+245,Samuel Wafula,37,35381,5,24/11/2015,Female,Widowed,Engineer,Masters Degree,Employed
+246,Esther Karanja,54,15000,1,24/12/2019,Female,Widowed,Trader,Masters Degree,Employed
+247,Lucy Otieno,52,15000,2,28/12/2025,Female,Divorced,Mechanic,Masters Degree,Employed
+248,Grace Mwangi,41,42070,3,14/08/2022,Female,Single,Engineer,Primary,Unemployed
+249,Paul Maina,21,30739,6,24/08/2017,Female,Single,Business Owner,High School,Self-Employed
+250,John Maina,33,47016,6,13/08/2022,Female,Single,Business Owner,High School,Employed
+251,Esther Onyango,49,105127,6,08/12/2020,Female,Married,Farmer,Primary,Employed
+252,Grace Auma,29,31666,9,02/04/2023,Female,Single,Trader,Certificate,Self-Employed
+253,John Odhiambo,31,65750,10,23/11/2022,Female,Widowed,Nurse,Primary,Self-Employed
+254,Alice Wanjiku,33,42722,8,09/07/2016,Male,Widowed,Farmer,Masters Degree,Employed
+255,Alice Cheruiyot,46,63994,6,07/11/2025,Male,Divorced,Trader,High School,Self-Employed
+256,Daniel Njeri,57,26788,6,25/12/2022,Male,Single,Nurse,High School,Employed
+257,Lucy Auma,45,40711,1,27/08/2017,Female,Divorced,Driver,Bachelor Degree,Employed
+258,Nancy Wanjiku,18,141324,2,15/06/2016,Female,Widowed,Doctor,Masters Degree,Self-Employed
+259,Michael Chebet,31,91987,7,14/05/2020,Male,Married,Civil Servant,Masters Degree,Employed
+260,John Karanja,53,17122,9,31/10/2015,Female,Married,Mechanic,Masters Degree,Employed
+261,Grace Kamau,22,140487,7,04/08/2021,Male,Single,Mechanic,High School,Employed
+262,Grace Njeri,18,35349,6,30/05/2018,Male,Divorced,Mechanic,Certificate,Unemployed
+263,James Kiprono,31,62285,4,26/06/2024,Female,Married,Clerk,Certificate,Self-Employed
+264,Lydia Wanjiku,49,48118,9,21/11/2021,Male,Married,Engineer,Masters Degree,Self-Employed
+265,Beatrice Wairimu,33,47374,6,01/01/2022,Male,Single,Farmer,Primary,Employed
+266,Stephen Omondi,63,73376,5,21/08/2025,Male,Widowed,Business Owner,Masters Degree,Employed
+267,Caroline Nyambura,40,43897,5,05/05/2015,Female,Widowed,Nurse,Masters Degree,Unemployed
+268,Ann Karanja,22,52077,2,22/07/2019,Male,Married,Driver,Diploma,Employed
+269,John Odhiambo,40,27254,6,06/06/2020,Male,Divorced,Doctor,Certificate,Employed
+270,Alice Maina,62,75399,7,27/03/2023,Male,Divorced,Mechanic,Bachelor Degree,Self-Employed
+271,Samuel Mutua,41,88398,8,10/03/2016,Male,Divorced,Driver,High School,Self-Employed
+272,Faith Otieno,25,66581,5,31/07/2016,Female,Widowed,Nurse,High School,Unemployed
+273,Samuel Omondi,18,22748,6,15/02/2024,Male,Married,Driver,Bachelor Degree,Employed
+274,Caroline Wafula,33,55223,8,27/03/2020,Male,Single,Accountant,Bachelor Degree,Self-Employed
+275,Joy Odhiambo,30,21078,10,16/02/2020,Female,Single,Teacher,Certificate,Employed
+276,Nancy Auma,54,28846,5,20/07/2020,Male,Single,Accountant,High School,Employed
+277,Peter Maina,26,237858,7,23/11/2024,Female,Single,Accountant,Primary,Self-Employed
+278,Lydia Odhiambo,39,54579,6,24/05/2021,Female,Single,Accountant,Bachelor Degree,Employed
+279,Paul Nyambura,31,52744,5,19/01/2020,Male,Married,Farmer,Diploma,Employed
+280,Lucy Cheruiyot,18,88634,9,09/03/2019,Female,Married,Nurse,Bachelor Degree,Self-Employed
+281,David Kibet,37,141843,1,16/09/2020,Male,Single,Engineer,Masters Degree,Self-Employed
+282,Lucy Auma,19,38552,9,26/09/2018,Female,Married,Business Owner,Bachelor Degree,Self-Employed
+283,Samuel Wairimu,45,87862,6,26/07/2016,Male,Widowed,Business Owner,Masters Degree,Employed
+284,Ann Omondi,18,97390,6,13/06/2024,Female,Divorced,Driver,Primary,Employed
+285,Samuel Achieng,37,71139,7,17/02/2019,Female,Single,Business Owner,Diploma,Employed
+286,Stephen Omondi,50,52668,10,23/12/2017,Male,Single,Business Owner,Diploma,Self-Employed
+287,Michael Wairimu,44,93757,7,29/11/2016,Male,Married,Teacher,Bachelor Degree,Self-Employed
+288,Daniel Achieng,32,71665,4,19/08/2025,Male,Widowed,Civil Servant,Diploma,Employed
+289,Ruth Odhiambo,43,55526,7,12/09/2016,Female,Single,Doctor,High School,Employed
+290,Dennis Nyambura,47,53119,6,25/10/2020,Female,Widowed,Civil Servant,High School,Employed
+291,Janet Nyambura,25,92216,6,26/02/2020,Female,Divorced,Business Owner,Diploma,Unemployed
+292,Joy Kiprono,51,46711,9,26/02/2017,Female,Married,Trader,Certificate,Self-Employed
+293,Dennis Auma,49,35967,6,27/11/2022,Female,Divorced,Mechanic,Masters Degree,Employed
+294,Ann Achieng,21,66212,10,25/01/2018,Female,Widowed,Civil Servant,High School,Employed
+295,Mercy Wafula,40,36781,2,04/04/2018,Female,Widowed,Clerk,Certificate,Employed
+296,Caroline Odhiambo,34,53156,4,20/05/2023,Female,Divorced,Engineer,Primary,Employed
+297,Beatrice Omondi,55,55156,4,26/11/2021,Male,Single,Clerk,Bachelor Degree,Employed
+298,Stephen Mutua,48,58094,1,13/07/2017,Male,Widowed,Civil Servant,Masters Degree,Self-Employed
+299,Faith Kamau,38,92900,1,18/04/2020,Male,Widowed,Clerk,Diploma,Unemployed
+300,Stephen Odhiambo,52,32530,5,09/05/2020,Female,Divorced,Clerk,Primary,Employed
+301,Paul Wanjiku,65,39430,10,07/03/2025,Male,Single,Engineer,Diploma,Self-Employed
+302,George Njeri,18,17065,1,22/11/2024,Female,Widowed,Engineer,Masters Degree,Self-Employed
+303,Alice Wafula,32,41395,1,15/10/2025,Male,Divorced,Business Owner,Bachelor Degree,Employed
+304,Janet Cheruiyot,25,26093,5,15/03/2016,Female,Widowed,Engineer,Bachelor Degree,Employed
+305,Peter Odhiambo,37,56417,2,01/04/2020,Female,Married,Doctor,Diploma,Employed
+306,Peter Njeri,25,73833,1,09/04/2022,Female,Divorced,Business Owner,Masters Degree,Unemployed
+307,Dennis Njeri,49,43114,10,29/06/2023,Female,Widowed,Mechanic,Certificate,Unemployed
+308,David Achieng,65,32914,3,22/12/2015,Male,Widowed,Civil Servant,High School,Employed
+309,Peter Onyango,39,65872,4,28/01/2015,Female,Divorced,Civil Servant,Certificate,Self-Employed
+310,Beatrice Omondi,19,51245,1,13/07/2021,Female,Divorced,Doctor,High School,Employed
+311,Susan Achieng,30,35126,8,12/09/2015,Female,Married,Accountant,Masters Degree,Self-Employed
+312,Janet Wafula,32,44317,2,20/08/2020,Female,Divorced,Business Owner,High School,Unemployed
+313,Kevin Auma,55,34806,3,16/06/2017,Female,Divorced,Accountant,Masters Degree,Self-Employed
+314,Janet Auma,42,39107,9,27/02/2021,Male,Married,Clerk,Bachelor Degree,Employed
+315,Lucy Wanjiku,40,19742,9,16/10/2024,Female,Divorced,Farmer,Bachelor Degree,Employed
+316,Mercy Nyambura,27,54112,9,04/04/2016,Male,Married,Engineer,Certificate,Self-Employed
+317,Michael Karanja,30,38846,2,31/07/2024,Male,Widowed,Farmer,Bachelor Degree,Self-Employed
+318,Lucy Otieno,44,93916,8,30/12/2019,Male,Widowed,Driver,Bachelor Degree,Employed
+319,Lydia Karanja,35,30364,5,25/08/2015,Male,Widowed,Trader,Primary,Employed
+320,Dennis Omondi,48,27711,2,13/05/2023,Male,Widowed,Civil Servant,Masters Degree,Employed
+321,Lydia Otieno,31,56065,2,19/09/2015,Female,Single,Trader,Diploma,Self-Employed
+322,Paul Kamau,18,29081,7,07/01/2017,Female,Widowed,Driver,Diploma,Employed
+323,James Nyambura,32,91720,3,19/03/2019,Female,Single,Engineer,Bachelor Degree,Self-Employed
+324,Michael Kamau,18,64700,4,29/05/2019,Male,Single,Trader,Diploma,Self-Employed
+325,Beatrice Nyambura,45,95341,7,21/07/2022,Female,Married,Nurse,Diploma,Self-Employed
+326,Kevin Kiprono,42,75282,4,18/11/2018,Male,Single,Clerk,Diploma,Self-Employed
+327,Paul Mwangi,50,98871,4,23/11/2021,Male,Single,Farmer,Bachelor Degree,Self-Employed
+328,John Wairimu,30,65403,1,18/05/2015,Male,Single,Accountant,Diploma,Self-Employed
+329,Lydia Odhiambo,35,53531,1,17/08/2017,Male,Divorced,Nurse,Masters Degree,Employed
+330,Samuel Omondi,29,65971,10,17/06/2021,Female,Married,Trader,High School,Self-Employed
+331,Michael Mutua,38,105563,7,28/05/2022,Female,Divorced,Teacher,Bachelor Degree,Employed
+332,Eric Njeri,47,20057,7,21/08/2025,Female,Single,Civil Servant,Masters Degree,Unemployed
+333,David Kibet,21,76707,6,12/07/2022,Female,Widowed,Engineer,Certificate,Self-Employed
+334,Grace Nyambura,55,55724,8,22/03/2019,Male,Married,Trader,Masters Degree,Employed
+335,Lucy Karanja,40,126307,1,14/08/2016,Female,Widowed,Mechanic,Bachelor Degree,Unemployed
+336,David Mutua,52,20642,5,03/07/2016,Male,Divorced,Clerk,Primary,Unemployed
+337,John Maina,32,55075,2,05/05/2025,Male,Single,Trader,Diploma,Employed
+338,Nancy Wairimu,33,54436,1,22/07/2022,Male,Married,Business Owner,Masters Degree,Employed
+339,Lydia Odhiambo,52,19655,8,13/07/2022,Male,Divorced,Trader,Primary,Employed
+340,Janet Odhiambo,42,35757,2,17/05/2017,Female,Married,Doctor,Bachelor Degree,Employed
+341,Dennis Onyango,56,47124,4,22/11/2022,Female,Divorced,Accountant,Diploma,Self-Employed
+342,Stephen Maina,18,38411,5,25/12/2020,Female,Divorced,Mechanic,Diploma,Unemployed
+343,Faith Auma,20,15000,6,23/03/2020,Male,Divorced,Civil Servant,Diploma,Employed
+344,Eric Mutua,45,88644,3,07/07/2015,Male,Divorced,Mechanic,Bachelor Degree,Employed
+345,Beatrice Chebet,40,34945,5,30/06/2021,Male,Married,Civil Servant,High School,Self-Employed
+346,Eric Mutua,35,24632,8,05/04/2019,Female,Divorced,Driver,Masters Degree,Unemployed
+347,Beatrice Auma,60,25795,8,13/03/2022,Male,Divorced,Engineer,High School,Employed
+348,Lydia Auma,48,43306,3,29/01/2023,Male,Single,Farmer,Masters Degree,Employed
+349,Paul Mwangi,22,116571,7,18/07/2015,Male,Married,Farmer,Masters Degree,Self-Employed
+350,Brian Odhiambo,44,48177,9,10/09/2016,Female,Divorced,Teacher,Bachelor Degree,Employed
+351,Susan Wairimu,42,64476,8,25/02/2022,Female,Single,Teacher,Bachelor Degree,Self-Employed
+352,Ruth Mwangi,43,70580,1,09/03/2021,Female,Divorced,Teacher,Bachelor Degree,Self-Employed
+353,Daniel Chebet,40,75011,3,13/02/2024,Male,Single,Mechanic,High School,Self-Employed
+354,Dennis Wairimu,25,47578,9,14/09/2017,Female,Divorced,Trader,Diploma,Employed
+355,Esther Onyango,29,144432,8,20/11/2015,Male,Married,Trader,Masters Degree,Employed
+356,Alice Wanjiku,29,48602,1,14/04/2024,Male,Widowed,Accountant,Diploma,Employed
+357,Caroline Otieno,48,33137,1,13/03/2021,Male,Single,Driver,Diploma,Employed
+358,Lucy Cheruiyot,34,48279,10,26/03/2022,Male,Single,Nurse,High School,Employed
+359,Alice Omondi,32,15000,8,08/02/2025,Female,Single,Farmer,Masters Degree,Self-Employed
+360,Peter Nyambura,50,25433,10,19/05/2025,Male,Married,Civil Servant,Primary,Self-Employed
+361,Dennis Omondi,26,47637,3,13/10/2025,Female,Single,Trader,High School,Employed
+362,Joy Omondi,66,48360,7,28/04/2021,Female,Widowed,Doctor,High School,Self-Employed
+363,Daniel Wanjiku,35,49817,9,12/11/2023,Female,Single,Farmer,Diploma,Employed
+364,George Wanjiku,27,50141,6,08/08/2017,Female,Divorced,Teacher,Masters Degree,Employed
+365,Lucy Karanja,25,41412,8,24/01/2018,Male,Divorced,Mechanic,Diploma,Employed
+366,Grace Omondi,49,71252,7,04/11/2019,Male,Divorced,Nurse,Masters Degree,Employed
+367,James Kiprono,54,85372,3,29/10/2015,Female,Married,Doctor,Diploma,Employed
+368,Esther Achieng,59,60764,2,21/07/2018,Male,Divorced,Driver,Certificate,Self-Employed
+369,Peter Achieng,48,71761,3,16/07/2023,Male,Married,Accountant,Diploma,Employed
+370,Lydia Kibet,39,86689,7,31/03/2021,Male,Single,Farmer,Certificate,Self-Employed
+371,James Wairimu,62,32418,10,20/03/2021,Female,Widowed,Teacher,Certificate,Employed
+372,David Wanjiku,33,55421,9,22/08/2019,Male,Married,Clerk,Diploma,Employed
+373,Kevin Kiprono,30,36668,5,25/11/2016,Female,Widowed,Engineer,Primary,Self-Employed
+374,Ruth Kiprono,25,35682,7,15/11/2016,Female,Widowed,Farmer,Certificate,Self-Employed
+375,Joy Auma,37,177258,10,27/10/2017,Male,Widowed,Farmer,High School,Employed
+376,Brian Onyango,26,77033,6,01/06/2018,Female,Divorced,Driver,Certificate,Unemployed
+377,George Wairimu,38,52681,3,30/10/2019,Female,Divorced,Business Owner,Masters Degree,Employed
+378,Caroline Cheruiyot,31,55656,3,02/04/2017,Female,Divorced,Trader,Masters Degree,Employed
+379,Stephen Auma,34,18013,10,17/10/2022,Male,Divorced,Accountant,Certificate,Self-Employed
+380,Lucy Onyango,49,82776,6,27/02/2024,Male,Married,Business Owner,Bachelor Degree,Employed
+381,Susan Nyambura,23,20360,1,06/01/2017,Female,Married,Driver,Certificate,Unemployed
+382,Daniel Wanjiku,19,162924,7,27/04/2024,Female,Married,Clerk,Certificate,Self-Employed
+383,Peter Kamau,50,47901,7,18/09/2017,Female,Single,Driver,Bachelor Degree,Unemployed
+384,Eric Onyango,18,34764,9,16/05/2020,Female,Single,Civil Servant,Masters Degree,Employed
+385,Lucy Nyambura,55,112201,10,15/01/2025,Male,Single,Nurse,Masters Degree,Self-Employed
+386,Esther Njeri,42,32488,10,15/06/2022,Male,Widowed,Civil Servant,Diploma,Unemployed
+387,Brian Achieng,31,32762,5,09/03/2016,Male,Married,Driver,Certificate,Unemployed
+388,John Omondi,41,41155,9,22/05/2019,Male,Divorced,Teacher,Diploma,Employed
+389,Ann Chebet,44,39247,2,04/03/2016,Male,Married,Civil Servant,Certificate,Employed
+390,John Odhiambo,18,56450,9,06/11/2018,Female,Divorced,Driver,Primary,Employed
+391,Beatrice Karanja,33,25039,6,30/11/2019,Male,Divorced,Teacher,Masters Degree,Unemployed
+392,Brian Cheruiyot,47,23214,2,16/04/2016,Male,Married,Mechanic,High School,Employed
+393,Grace Cheruiyot,32,60349,9,10/03/2021,Female,Widowed,Nurse,Diploma,Unemployed
+394,Grace Njeri,19,41629,7,23/01/2022,Female,Single,Doctor,Bachelor Degree,Employed
+395,Dennis Karanja,38,22701,10,26/11/2024,Female,Widowed,Teacher,Masters Degree,Employed
+396,Dennis Kiprono,34,102766,2,29/05/2017,Male,Married,Civil Servant,Certificate,Employed
+397,John Achieng,56,81644,5,18/03/2017,Female,Divorced,Business Owner,Diploma,Employed
+398,David Omondi,48,102078,2,08/11/2021,Female,Divorced,Driver,Bachelor Degree,Employed
+399,George Wafula,42,63451,10,07/12/2016,Male,Married,Civil Servant,Primary,Employed
+400,Ann Achieng,34,61564,3,04/09/2017,Female,Married,Mechanic,Diploma,Employed
+401,Nancy Kamau,37,47938,10,10/09/2019,Female,Widowed,Engineer,Diploma,Employed
+402,Lydia Njeri,36,26344,9,16/02/2022,Male,Widowed,Trader,High School,Unemployed
+403,Samuel Karanja,38,15000,10,05/02/2017,Male,Divorced,Teacher,Diploma,Employed
+404,Dennis Onyango,39,64313,9,13/07/2016,Female,Widowed,Clerk,Diploma,Self-Employed
+405,Daniel Karanja,49,15000,8,30/08/2019,Male,Single,Business Owner,Primary,Employed
+406,Paul Mutua,27,62444,5,04/12/2023,Male,Divorced,Nurse,Bachelor Degree,Employed
+407,Grace Karanja,51,26266,10,28/03/2018,Female,Single,Business Owner,Primary,Employed
+408,Paul Nyambura,41,33175,6,02/01/2018,Male,Widowed,Mechanic,High School,Employed
+409,Faith Mutua,35,55851,5,08/10/2019,Male,Widowed,Trader,Certificate,Self-Employed
+410,George Wanjiku,37,163087,8,01/09/2024,Male,Married,Nurse,Masters Degree,Self-Employed
+411,Daniel Maina,40,92078,10,05/08/2021,Female,Married,Business Owner,High School,Employed
+412,Dennis Odhiambo,40,64185,1,20/10/2023,Female,Divorced,Business Owner,Bachelor Degree,Self-Employed
+413,Samuel Wafula,45,24691,5,20/11/2016,Female,Single,Engineer,Diploma,Employed
+414,Mercy Kiprono,28,58569,3,21/04/2025,Male,Married,Engineer,Masters Degree,Self-Employed
+415,George Mutua,37,59710,7,12/08/2018,Female,Married,Business Owner,Masters Degree,Self-Employed
+416,Stephen Chebet,42,115972,7,05/01/2018,Female,Single,Clerk,Primary,Self-Employed
+417,Michael Kiprono,35,87417,6,09/07/2019,Female,Widowed,Civil Servant,Bachelor Degree,Employed
+418,Alice Wanjiku,50,69007,8,11/01/2015,Female,Single,Mechanic,Diploma,Self-Employed
+419,Ruth Odhiambo,34,111907,8,11/06/2017,Female,Divorced,Trader,Certificate,Self-Employed
+420,Eric Kamau,39,26444,10,19/02/2021,Female,Divorced,Clerk,Primary,Employed
+421,Faith Karanja,24,20660,1,08/07/2015,Male,Married,Driver,Diploma,Employed
+422,Ruth Odhiambo,27,124434,3,03/01/2015,Female,Married,Trader,Primary,Employed
+423,Esther Kiprono,30,22162,2,05/05/2022,Female,Married,Teacher,Diploma,Employed
+424,Ann Mutua,40,32206,7,06/01/2022,Male,Single,Teacher,High School,Self-Employed
+425,James Kamau,29,189370,10,07/05/2020,Male,Widowed,Teacher,Primary,Employed
+426,Samuel Achieng,38,96343,7,20/10/2022,Male,Widowed,Farmer,High School,Employed
+427,James Achieng,21,18265,2,19/04/2019,Female,Divorced,Trader,High School,Employed
+428,Paul Kamau,65,75742,3,17/04/2019,Male,Single,Business Owner,Masters Degree,Self-Employed
+429,John Maina,45,81801,4,03/11/2016,Male,Widowed,Business Owner,Masters Degree,Unemployed
+430,Alice Odhiambo,34,62022,2,18/12/2019,Male,Married,Farmer,Bachelor Degree,Unemployed
+431,David Maina,28,41423,7,10/03/2023,Female,Married,Nurse,Certificate,Employed
+432,James Mutua,27,27158,9,25/03/2022,Female,Single,Clerk,Certificate,Employed
+433,Michael Wairimu,40,113006,9,21/04/2017,Male,Widowed,Trader,Masters Degree,Employed
+434,Lucy Mutua,56,77952,8,12/08/2015,Female,Single,Nurse,Diploma,Employed
+435,Nancy Wanjiku,26,42839,9,26/02/2022,Male,Divorced,Civil Servant,High School,Employed
+436,Alice Omondi,26,68228,7,04/05/2019,Female,Married,Driver,Primary,Employed
+437,Eric Wanjiku,30,59389,1,10/03/2015,Female,Married,Teacher,Primary,Employed
+438,Lucy Onyango,54,46859,9,21/08/2025,Female,Widowed,Accountant,Masters Degree,Employed
+439,James Nyambura,39,37886,9,06/07/2019,Male,Divorced,Farmer,Certificate,Unemployed
+440,Michael Odhiambo,52,61721,3,20/11/2015,Female,Widowed,Business Owner,Masters Degree,Self-Employed
+441,George Wanjiku,29,32933,5,24/07/2023,Female,Married,Teacher,High School,Self-Employed
+442,Janet Chebet,51,40923,2,20/12/2015,Female,Single,Trader,Masters Degree,Unemployed
+443,Susan Njeri,23,32346,2,26/04/2023,Male,Married,Doctor,Primary,Self-Employed
+444,Caroline Maina,47,35021,9,02/11/2016,Female,Married,Civil Servant,High School,Employed
+445,Paul Kiprono,29,57953,2,30/05/2023,Male,Divorced,Accountant,Certificate,Self-Employed
+446,James Kiprono,64,23325,10,15/11/2020,Male,Widowed,Driver,Bachelor Degree,Employed
+447,Mercy Auma,45,62835,10,15/01/2019,Male,Divorced,Engineer,Certificate,Employed
+448,Faith Omondi,52,129837,2,03/09/2023,Male,Single,Teacher,Primary,Employed
+449,Mercy Auma,31,21549,6,28/09/2017,Female,Married,Engineer,Primary,Employed
+450,Lucy Chebet,41,48959,4,14/03/2021,Female,Married,Accountant,Masters Degree,Employed
+451,Peter Wanjiku,28,131067,10,03/08/2018,Female,Single,Mechanic,Masters Degree,Employed
+452,Mercy Njeri,49,95075,4,11/02/2025,Male,Widowed,Farmer,Diploma,Unemployed
+453,Ann Wafula,44,130227,6,17/09/2024,Male,Widowed,Teacher,Certificate,Employed
+454,Ann Omondi,24,31991,5,01/04/2017,Male,Widowed,Civil Servant,Bachelor Degree,Employed
+455,Caroline Odhiambo,38,30884,9,24/11/2025,Male,Married,Teacher,Diploma,Employed
+456,Joy Nyambura,30,74669,6,08/04/2015,Male,Divorced,Teacher,Masters Degree,Employed
+457,Alice Wafula,41,80831,2,22/03/2019,Male,Married,Accountant,Diploma,Employed
+458,Mercy Kamau,23,23386,5,12/10/2025,Male,Single,Nurse,Bachelor Degree,Self-Employed
+459,Daniel Maina,58,63032,8,19/08/2019,Male,Single,Mechanic,High School,Employed
+460,George Onyango,39,32580,2,23/02/2022,Male,Widowed,Clerk,High School,Unemployed
+461,Ann Kiprono,44,28214,6,27/08/2017,Female,Divorced,Civil Servant,Diploma,Employed
+462,Joy Wanjiku,27,51470,4,18/01/2018,Male,Single,Engineer,Primary,Employed
+463,John Karanja,29,102914,6,04/11/2016,Female,Single,Mechanic,Certificate,Self-Employed
+464,Paul Odhiambo,31,21072,8,26/10/2025,Female,Widowed,Trader,Primary,Employed
+465,Grace Wafula,52,53371,10,06/01/2016,Male,Married,Civil Servant,High School,Employed
+466,Daniel Mutua,29,56117,6,09/01/2016,Female,Single,Clerk,Certificate,Self-Employed
+467,George Njeri,39,44735,1,01/12/2017,Female,Widowed,Mechanic,Masters Degree,Self-Employed
+468,Joy Achieng,25,28743,8,03/03/2021,Male,Married,Farmer,Primary,Employed
+469,George Mutua,18,66489,3,10/09/2015,Male,Widowed,Civil Servant,Masters Degree,Employed
+470,Stephen Wanjiku,63,24862,10,25/01/2022,Female,Single,Teacher,Primary,Employed
+471,Felix Karanja,37,81072,3,20/03/2017,Male,Divorced,Farmer,Primary,Unemployed
+472,John Otieno,33,64756,3,26/07/2025,Female,Widowed,Driver,Primary,Unemployed
+473,Susan Chebet,38,46196,3,17/04/2019,Female,Married,Engineer,Certificate,Employed
+474,John Kamau,44,70245,1,20/02/2018,Male,Divorced,Driver,Diploma,Employed
+475,Lydia Auma,35,31149,1,24/11/2024,Male,Divorced,Accountant,High School,Employed
+476,Dennis Kibet,25,107779,4,14/09/2019,Male,Widowed,Doctor,Certificate,Unemployed
+477,Lydia Auma,51,65174,6,18/05/2020,Female,Widowed,Trader,High School,Employed
+478,Samuel Wairimu,67,40942,4,17/04/2015,Male,Divorced,Teacher,Diploma,Self-Employed
+479,Esther Omondi,38,22312,4,08/12/2020,Male,Single,Nurse,Masters Degree,Employed
+480,Peter Nyambura,33,27027,1,14/09/2017,Male,Widowed,Civil Servant,High School,Employed
+481,Joy Omondi,38,67360,6,22/12/2016,Female,Single,Doctor,Masters Degree,Unemployed
+482,Eric Omondi,18,33259,3,11/12/2018,Male,Widowed,Mechanic,Certificate,Employed
+483,Caroline Otieno,26,44960,2,20/12/2016,Male,Married,Business Owner,High School,Self-Employed
+484,Michael Auma,44,22708,1,23/03/2015,Female,Married,Engineer,Certificate,Self-Employed
+485,Grace Cheruiyot,35,119902,1,15/01/2023,Male,Married,Business Owner,Masters Degree,Employed
+486,Kevin Achieng,31,38309,9,14/04/2025,Female,Single,Civil Servant,Masters Degree,Employed
+487,Susan Onyango,30,40884,10,25/07/2025,Male,Divorced,Trader,Certificate,Self-Employed
+488,Grace Chebet,38,31658,8,12/07/2016,Female,Married,Doctor,Bachelor Degree,Unemployed
+489,Felix Wairimu,43,100146,6,11/10/2022,Male,Married,Accountant,Certificate,Employed
+490,Daniel Wafula,43,193534,3,26/03/2023,Male,Single,Doctor,Bachelor Degree,Employed
+491,Alice Omondi,21,42836,1,23/05/2019,Male,Divorced,Business Owner,High School,Employed
+492,Eric Achieng,52,40538,8,04/03/2022,Male,Divorced,Doctor,Primary,Self-Employed
+493,Esther Cheruiyot,31,15000,3,01/09/2017,Male,Divorced,Driver,Primary,Employed
+494,Dennis Mutua,48,30398,2,22/12/2017,Female,Divorced,Farmer,Masters Degree,Employed
+495,Mercy Onyango,20,54721,8,06/01/2015,Female,Married,Accountant,Diploma,Employed
+496,David Maina,26,48119,9,20/11/2024,Female,Single,Driver,Bachelor Degree,Employed
+497,Paul Mutua,52,44572,3,20/04/2022,Female,Single,Teacher,Certificate,Employed
+498,Samuel Kiprono,23,47855,2,24/03/2015,Male,Divorced,Engineer,Diploma,Employed
+499,Beatrice Wanjiku,35,136902,9,21/10/2016,Male,Divorced,Business Owner,Bachelor Degree,Employed
+500,Caroline Mwangi,27,15000,7,06/01/2025,Male,Widowed,Engineer,Primary,Self-Employed
+501,Samuel Odhiambo,29,91486,4,19/02/2016,Female,Divorced,Clerk,Certificate,Self-Employed
+502,Joy Achieng,18,38405,1,03/05/2018,Female,Widowed,Engineer,Primary,Self-Employed
+503,Brian Chebet,63,34083,2,17/01/2019,Female,Widowed,Nurse,Primary,Self-Employed
+504,Dennis Njeri,41,79197,5,16/04/2015,Male,Widowed,Farmer,Certificate,Self-Employed
+505,David Auma,38,31193,8,20/10/2023,Female,Single,Clerk,Bachelor Degree,Employed
+506,Grace Maina,39,137761,7,07/05/2019,Female,Married,Driver,Primary,Self-Employed
+507,John Karanja,33,54765,5,14/12/2017,Male,Divorced,Business Owner,Primary,Employed
+508,Paul Achieng,28,106861,2,11/09/2016,Female,Widowed,Business Owner,High School,Employed
+509,Mercy Onyango,52,33052,9,17/03/2021,Female,Widowed,Business Owner,High School,Self-Employed
+510,Ann Wanjiku,32,37735,7,04/05/2020,Male,Married,Farmer,Diploma,Employed
+511,Grace Odhiambo,52,75461,4,09/12/2016,Male,Single,Accountant,Primary,Employed
+512,Ruth Odhiambo,45,107655,3,30/08/2022,Female,Divorced,Doctor,Primary,Employed
+513,David Nyambura,34,42171,7,23/12/2015,Female,Divorced,Mechanic,Diploma,Self-Employed
+514,Alice Mwangi,45,102209,10,14/04/2025,Female,Single,Accountant,High School,Employed
+515,Eric Omondi,30,85536,10,30/08/2016,Male,Single,Business Owner,Primary,Unemployed
+516,Ann Nyambura,55,144287,6,24/10/2023,Female,Divorced,Accountant,Masters Degree,Self-Employed
+517,Eric Wairimu,44,93293,8,11/06/2020,Male,Married,Trader,Diploma,Employed
+518,Nancy Wairimu,44,43207,7,12/08/2016,Male,Widowed,Civil Servant,Masters Degree,Employed
+519,Mercy Auma,25,15065,5,31/08/2017,Female,Single,Civil Servant,Certificate,Employed
+520,Peter Auma,44,53563,2,27/06/2018,Male,Married,Trader,Masters Degree,Employed
+521,Paul Cheruiyot,35,41519,5,20/12/2019,Female,Single,Nurse,Diploma,Self-Employed
+522,Janet Chebet,21,84778,8,15/05/2017,Female,Single,Mechanic,High School,Self-Employed
+523,Ann Kibet,35,58078,7,26/09/2015,Male,Single,Engineer,High School,Self-Employed
+524,George Odhiambo,52,45070,1,24/10/2024,Male,Single,Driver,Primary,Self-Employed
+525,Esther Odhiambo,45,99119,5,18/04/2025,Female,Widowed,Mechanic,Diploma,Employed
+526,Janet Achieng,41,49920,1,15/02/2022,Male,Divorced,Driver,Bachelor Degree,Unemployed
+527,Grace Auma,42,33162,10,02/01/2020,Female,Divorced,Engineer,Certificate,Self-Employed
+528,George Wanjiku,38,20027,5,26/05/2023,Male,Widowed,Teacher,High School,Self-Employed
+529,Eric Odhiambo,41,136125,4,29/07/2024,Male,Married,Trader,Masters Degree,Employed
+530,Michael Mwangi,18,51382,1,05/08/2019,Female,Married,Clerk,High School,Employed
+531,Lucy Mwangi,47,61617,4,28/09/2021,Female,Divorced,Doctor,Masters Degree,Self-Employed
+532,Peter Chebet,30,65306,7,17/03/2022,Female,Widowed,Trader,High School,Employed
+533,Ann Kibet,35,29427,10,26/03/2020,Female,Single,Teacher,Bachelor Degree,Self-Employed
+534,George Maina,41,21156,9,06/06/2022,Female,Divorced,Clerk,Primary,Self-Employed
+535,James Cheruiyot,23,64007,5,27/05/2020,Female,Divorced,Trader,Masters Degree,Employed
+536,Felix Wafula,41,117346,4,22/12/2022,Male,Married,Teacher,Bachelor Degree,Employed
+537,Susan Cheruiyot,28,72328,3,14/07/2019,Male,Widowed,Trader,Certificate,Unemployed
+538,Ruth Onyango,20,25240,7,03/03/2025,Male,Married,Civil Servant,Masters Degree,Employed
+539,Joy Nyambura,46,39194,8,31/12/2022,Female,Divorced,Engineer,Masters Degree,Unemployed
+540,Lydia Njeri,28,15000,5,30/10/2024,Male,Widowed,Engineer,Masters Degree,Self-Employed
+541,Beatrice Nyambura,40,85781,3,25/11/2017,Female,Single,Nurse,Certificate,Employed
+542,Beatrice Wafula,58,31240,7,03/07/2017,Female,Divorced,Trader,Bachelor Degree,Employed
+543,John Achieng,19,104563,8,19/04/2018,Male,Single,Driver,High School,Self-Employed
+544,Faith Onyango,40,29689,9,11/08/2020,Female,Widowed,Teacher,High School,Employed
+545,Dennis Cheruiyot,31,54760,7,16/07/2016,Female,Married,Civil Servant,Masters Degree,Employed
+546,Paul Wanjiku,60,152050,8,08/01/2017,Female,Married,Civil Servant,Masters Degree,Self-Employed
+547,Brian Karanja,50,69948,5,26/08/2015,Male,Married,Business Owner,High School,Employed
+548,Lucy Wanjiku,37,107736,3,28/06/2020,Female,Widowed,Accountant,Diploma,Employed
+549,Caroline Onyango,35,37349,1,28/10/2025,Male,Married,Doctor,Certificate,Self-Employed
+550,Brian Cheruiyot,49,73807,9,27/08/2025,Male,Single,Clerk,Primary,Employed
+551,Beatrice Mutua,24,43643,4,10/01/2022,Female,Divorced,Engineer,Primary,Employed
+552,Michael Omondi,27,45200,5,21/04/2019,Male,Single,Teacher,Certificate,Employed
+553,Ann Karanja,56,71573,9,20/08/2025,Female,Widowed,Clerk,High School,Unemployed
+554,Felix Auma,40,69289,6,04/11/2018,Male,Married,Accountant,Primary,Employed
+555,Joy Kamau,52,69512,4,24/07/2017,Male,Married,Farmer,Certificate,Employed
+556,Stephen Otieno,51,40841,7,22/12/2022,Female,Single,Business Owner,Primary,Employed
+557,Faith Mwangi,60,123741,1,04/06/2022,Male,Widowed,Driver,Diploma,Employed
+558,Lydia Kiprono,21,24229,8,21/05/2016,Male,Married,Doctor,Masters Degree,Employed
+559,Brian Wafula,39,16965,7,25/01/2022,Male,Divorced,Business Owner,Bachelor Degree,Employed
+560,Kevin Chebet,50,43609,2,10/11/2022,Male,Divorced,Farmer,Primary,Self-Employed
+561,Dennis Wairimu,44,35609,4,31/07/2020,Female,Married,Civil Servant,Masters Degree,Employed
+562,Ann Njeri,24,47525,1,06/08/2019,Female,Married,Doctor,Diploma,Employed
+563,Joy Mwangi,37,141967,1,16/09/2018,Male,Single,Business Owner,Masters Degree,Employed
+564,Kevin Wanjiku,48,78187,9,16/07/2020,Male,Single,Trader,Masters Degree,Employed
+565,John Wafula,26,58751,5,04/08/2017,Female,Single,Farmer,High School,Self-Employed
+566,Mercy Wafula,42,52728,6,20/10/2024,Female,Widowed,Doctor,Primary,Employed
+567,Alice Otieno,36,43381,1,25/01/2016,Male,Married,Civil Servant,Certificate,Employed
+568,John Wairimu,42,42930,5,11/01/2025,Male,Divorced,Civil Servant,High School,Employed
+569,David Onyango,48,30275,8,11/04/2016,Female,Widowed,Doctor,Diploma,Employed
+570,Ruth Njeri,31,48610,2,21/12/2023,Male,Single,Engineer,Primary,Employed
+571,Janet Omondi,18,83318,8,01/09/2019,Female,Married,Business Owner,Diploma,Employed
+572,Esther Wairimu,40,51657,1,27/09/2023,Male,Widowed,Driver,Primary,Employed
+573,Ruth Karanja,19,35687,1,14/12/2024,Male,Divorced,Clerk,Certificate,Self-Employed
+574,Daniel Kibet,24,68887,10,20/02/2015,Male,Divorced,Mechanic,Bachelor Degree,Employed
+575,Daniel Wairimu,43,47983,2,20/09/2022,Female,Married,Driver,Certificate,Self-Employed
+576,Susan Onyango,28,40572,3,11/06/2022,Male,Single,Clerk,High School,Employed
+577,Alice Auma,29,30147,8,01/09/2020,Male,Single,Driver,Certificate,Self-Employed
+578,Samuel Kiprono,50,242294,1,13/09/2017,Male,Widowed,Accountant,High School,Employed
+579,John Karanja,43,74299,10,19/11/2015,Female,Single,Driver,Diploma,Employed
+580,Faith Auma,42,145350,1,18/07/2018,Male,Widowed,Accountant,Primary,Employed
+581,Lydia Mwangi,25,15000,2,01/04/2021,Female,Married,Clerk,Masters Degree,Employed
+582,Samuel Maina,32,163735,1,12/02/2020,Male,Widowed,Civil Servant,Bachelor Degree,Employed
+583,Nancy Wairimu,45,168467,8,10/08/2023,Female,Widowed,Farmer,Primary,Employed
+584,Susan Mutua,54,50726,1,08/07/2023,Female,Divorced,Clerk,Certificate,Employed
+585,Michael Maina,30,30347,2,21/02/2021,Male,Married,Driver,High School,Employed
+586,Daniel Chebet,51,30914,2,20/03/2024,Female,Married,Nurse,Primary,Employed
+587,Alice Onyango,41,42133,4,07/06/2025,Female,Married,Doctor,Certificate,Self-Employed
+588,Paul Chebet,33,66625,1,17/03/2016,Male,Widowed,Driver,Masters Degree,Employed
+589,Michael Kamau,48,46784,8,10/08/2021,Male,Single,Mechanic,Diploma,Employed
+590,Eric Auma,26,48862,9,28/05/2024,Male,Married,Doctor,High School,Self-Employed
+591,David Wairimu,32,97642,10,29/02/2016,Female,Widowed,Accountant,Bachelor Degree,Self-Employed
+592,Daniel Mutua,18,55292,5,09/04/2025,Female,Divorced,Trader,Diploma,Self-Employed
+593,Kevin Kamau,60,93716,7,10/01/2024,Female,Divorced,Doctor,Masters Degree,Self-Employed
+594,Lydia Odhiambo,47,43691,4,28/06/2025,Male,Divorced,Clerk,Certificate,Employed
+595,Susan Kamau,43,29501,3,01/05/2025,Female,Single,Civil Servant,Bachelor Degree,Self-Employed
+596,Eric Omondi,48,37924,7,21/05/2020,Female,Widowed,Teacher,Bachelor Degree,Unemployed
+597,Brian Onyango,33,38476,3,12/03/2016,Male,Single,Nurse,Certificate,Employed
+598,Lucy Njeri,41,77384,5,31/05/2023,Female,Married,Teacher,Masters Degree,Employed
+599,Ann Odhiambo,62,25834,9,18/10/2023,Male,Divorced,Driver,Primary,Employed
+600,Alice Nyambura,40,56655,4,28/11/2021,Female,Married,Mechanic,Masters Degree,Employed
+601,Daniel Otieno,37,64306,7,24/03/2018,Female,Widowed,Clerk,Certificate,Unemployed
+602,Lydia Otieno,51,115775,1,31/10/2025,Female,Married,Business Owner,Diploma,Employed
+603,Joy Maina,35,88560,10,22/04/2024,Male,Married,Trader,Diploma,Employed
+604,Susan Wanjiku,38,41766,3,27/12/2016,Male,Single,Accountant,Primary,Employed
+605,Peter Nyambura,44,59603,5,22/10/2019,Male,Married,Business Owner,Certificate,Employed
+606,Samuel Karanja,28,70113,3,24/01/2015,Male,Married,Civil Servant,Bachelor Degree,Self-Employed
+607,Paul Wairimu,40,108072,5,28/07/2015,Female,Divorced,Farmer,Masters Degree,Self-Employed
+608,Michael Mutua,34,15166,3,25/07/2018,Male,Married,Accountant,Bachelor Degree,Self-Employed
+609,David Wanjiku,18,34040,6,08/01/2021,Male,Married,Clerk,Certificate,Employed
+610,Esther Wafula,32,88930,4,18/09/2018,Female,Single,Farmer,Masters Degree,Employed
+611,John Mutua,48,68052,10,18/11/2018,Male,Single,Clerk,Certificate,Employed
+612,Janet Achieng,31,38314,7,12/04/2019,Female,Divorced,Teacher,Bachelor Degree,Employed
+613,Paul Maina,57,40400,9,21/03/2024,Female,Widowed,Teacher,Certificate,Self-Employed
+614,Stephen Odhiambo,19,103394,6,27/01/2025,Male,Single,Engineer,Bachelor Degree,Self-Employed
+615,Brian Wanjiku,42,48314,4,24/12/2020,Male,Widowed,Farmer,High School,Self-Employed
+616,George Chebet,42,30514,2,11/01/2021,Male,Single,Driver,Masters Degree,Employed
+617,Mercy Wanjiku,32,55309,2,20/09/2018,Male,Married,Trader,Bachelor Degree,Employed
+618,Eric Mutua,33,67141,5,16/10/2015,Female,Widowed,Driver,Masters Degree,Self-Employed
+619,Ruth Cheruiyot,48,21859,1,15/07/2019,Female,Single,Mechanic,Primary,Self-Employed
+620,Beatrice Wairimu,18,52865,2,12/03/2022,Male,Single,Civil Servant,Bachelor Degree,Employed
+621,Ann Wafula,44,54597,10,10/03/2016,Male,Divorced,Driver,Diploma,Self-Employed
+622,George Mwangi,46,73165,8,07/06/2019,Male,Married,Engineer,Masters Degree,Self-Employed
+623,Lucy Nyambura,42,42414,5,21/05/2019,Male,Divorced,Clerk,Masters Degree,Self-Employed
+624,Esther Mwangi,26,53641,9,07/04/2022,Male,Single,Teacher,Primary,Employed
+625,Nancy Onyango,51,45604,9,03/06/2021,Male,Divorced,Nurse,Masters Degree,Employed
+626,Felix Maina,41,47189,4,25/04/2023,Female,Married,Engineer,High School,Employed
+627,Nancy Kiprono,31,46429,4,23/06/2017,Male,Married,Clerk,Bachelor Degree,Self-Employed
+628,Mercy Nyambura,35,63133,8,22/07/2024,Male,Divorced,Clerk,Primary,Self-Employed
+629,Faith Odhiambo,44,41951,10,23/10/2017,Female,Divorced,Civil Servant,High School,Self-Employed
+630,Stephen Mutua,48,35737,2,12/07/2022,Female,Single,Nurse,Certificate,Employed
+631,John Cheruiyot,42,147695,10,13/06/2020,Female,Married,Business Owner,Bachelor Degree,Employed
+632,Lucy Cheruiyot,18,41037,7,01/02/2019,Male,Single,Civil Servant,High School,Employed
+633,Joy Chebet,25,25830,5,24/10/2023,Female,Married,Clerk,Masters Degree,Self-Employed
+634,Felix Auma,43,84076,8,20/09/2018,Female,Divorced,Trader,Diploma,Employed
+635,Faith Njeri,36,44298,10,09/03/2021,Male,Divorced,Engineer,Bachelor Degree,Self-Employed
+636,Peter Wanjiku,38,37039,2,15/03/2017,Male,Single,Business Owner,Bachelor Degree,Unemployed
+637,Paul Omondi,38,98432,4,18/07/2019,Male,Divorced,Mechanic,Bachelor Degree,Employed
+638,Stephen Kamau,42,98528,6,17/04/2020,Female,Married,Business Owner,Masters Degree,Employed
+639,Ann Kamau,49,66214,8,11/08/2024,Male,Widowed,Civil Servant,Bachelor Degree,Self-Employed
+640,Susan Mutua,45,245860,10,13/02/2015,Male,Married,Driver,High School,Employed
+641,Eric Omondi,30,16344,3,03/01/2017,Female,Divorced,Teacher,High School,Self-Employed
+642,Caroline Mutua,48,56275,2,16/07/2023,Female,Divorced,Nurse,Primary,Employed
+643,Dennis Kibet,57,107898,6,01/07/2022,Female,Widowed,Driver,Primary,Employed
+644,Stephen Cheruiyot,25,78411,2,13/06/2015,Female,Divorced,Business Owner,Bachelor Degree,Employed
+645,Grace Onyango,35,29556,7,24/05/2021,Female,Single,Mechanic,Certificate,Employed
+646,Janet Mutua,43,53423,9,22/03/2019,Female,Divorced,Civil Servant,Diploma,Self-Employed
+647,Caroline Wairimu,38,135541,1,21/11/2023,Male,Widowed,Engineer,High School,Self-Employed
+648,Michael Kiprono,36,43887,4,12/11/2015,Male,Married,Engineer,Certificate,Employed
+649,Daniel Achieng,30,47943,4,01/10/2021,Female,Divorced,Doctor,Primary,Employed
+650,Susan Auma,35,15000,8,26/05/2020,Male,Married,Clerk,Diploma,Employed
+651,Joy Otieno,19,77345,3,02/04/2015,Male,Married,Clerk,Bachelor Degree,Employed
+652,Felix Omondi,35,49223,3,10/06/2015,Male,Married,Trader,High School,Employed
+653,David Wairimu,34,31216,10,17/10/2020,Male,Divorced,Farmer,High School,Self-Employed
+654,Nancy Auma,43,252336,8,14/01/2020,Male,Married,Accountant,Bachelor Degree,Employed
+655,Lucy Omondi,36,73335,3,07/08/2016,Female,Married,Doctor,Masters Degree,Employed
+656,Janet Karanja,27,57595,10,04/11/2018,Male,Married,Accountant,Diploma,Employed
+657,Faith Mwangi,50,49651,4,25/06/2016,Female,Married,Business Owner,Primary,Employed
+658,Caroline Wairimu,33,33132,10,27/12/2016,Male,Single,Farmer,Diploma,Employed
+659,Kevin Wairimu,18,18949,9,24/05/2022,Male,Widowed,Mechanic,Diploma,Unemployed
+660,Alice Otieno,47,122859,9,26/02/2019,Female,Married,Driver,Diploma,Employed
+661,Eric Omondi,32,53534,2,06/12/2018,Female,Married,Trader,Diploma,Employed
+662,Joy Wanjiku,39,33898,5,03/08/2023,Female,Divorced,Nurse,Primary,Self-Employed
+663,Beatrice Mwangi,34,28718,10,14/12/2022,Male,Single,Accountant,Masters Degree,Employed
+664,Daniel Cheruiyot,27,40776,7,21/04/2017,Female,Single,Engineer,Diploma,Employed
+665,Eric Kiprono,36,51334,5,22/04/2022,Female,Divorced,Business Owner,Certificate,Employed
+666,David Odhiambo,44,44312,7,19/08/2022,Female,Married,Civil Servant,Bachelor Degree,Self-Employed
+667,Caroline Kiprono,24,114297,5,22/03/2021,Female,Widowed,Doctor,High School,Employed
+668,Alice Achieng,40,77293,4,03/08/2024,Female,Married,Farmer,High School,Self-Employed
+669,David Cheruiyot,30,60894,9,13/09/2020,Male,Married,Accountant,Masters Degree,Unemployed
+670,Lucy Wanjiku,38,31355,3,22/01/2015,Female,Widowed,Farmer,Primary,Employed
+671,Joy Maina,37,43266,2,13/12/2017,Male,Widowed,Accountant,Bachelor Degree,Employed
+672,Michael Wafula,70,36629,10,11/05/2022,Male,Married,Clerk,Diploma,Employed
+673,Brian Odhiambo,39,26460,9,04/12/2019,Female,Married,Teacher,Bachelor Degree,Employed
+674,Michael Mutua,48,106127,10,22/09/2020,Male,Single,Civil Servant,High School,Self-Employed
+675,Brian Njeri,30,142227,2,06/05/2022,Female,Widowed,Civil Servant,Masters Degree,Self-Employed
+676,David Omondi,26,25418,4,07/06/2019,Male,Single,Farmer,Bachelor Degree,Self-Employed
+677,Beatrice Nyambura,54,42191,10,11/03/2018,Female,Divorced,Trader,High School,Self-Employed
+678,Dennis Karanja,18,32340,7,19/10/2021,Male,Divorced,Engineer,Diploma,Employed
+679,Faith Nyambura,53,18078,2,04/09/2020,Female,Divorced,Farmer,Bachelor Degree,Self-Employed
+680,Peter Nyambura,26,119278,10,23/09/2025,Female,Widowed,Accountant,Bachelor Degree,Employed
+681,Paul Mutua,24,43090,6,03/06/2020,Female,Widowed,Business Owner,Primary,Self-Employed
+682,Faith Kiprono,26,37869,2,28/05/2020,Female,Married,Clerk,Masters Degree,Employed
+683,Lucy Cheruiyot,53,113256,7,30/07/2017,Female,Single,Doctor,Certificate,Employed
+684,Ann Wanjiku,36,31944,7,13/10/2017,Female,Single,Mechanic,High School,Employed
+685,Samuel Maina,49,129230,4,05/05/2020,Female,Married,Doctor,Masters Degree,Employed
+686,Janet Odhiambo,60,37150,8,07/06/2025,Male,Married,Doctor,High School,Employed
+687,Peter Odhiambo,32,48597,4,14/10/2024,Male,Married,Business Owner,Certificate,Employed
+688,Paul Achieng,36,62664,2,30/09/2016,Male,Widowed,Business Owner,Primary,Employed
+689,Alice Nyambura,36,39261,1,28/07/2023,Female,Divorced,Business Owner,Certificate,Employed
+690,Felix Omondi,18,39616,5,09/07/2020,Female,Married,Mechanic,Certificate,Unemployed
+691,Joy Omondi,46,40123,3,18/06/2019,Male,Widowed,Driver,Bachelor Degree,Self-Employed
+692,Michael Maina,19,20095,7,14/05/2015,Male,Widowed,Farmer,Masters Degree,Employed
+693,John Cheruiyot,23,53410,1,23/10/2020,Male,Married,Accountant,Bachelor Degree,Employed
+694,Samuel Maina,56,56969,10,17/02/2016,Female,Married,Mechanic,Certificate,Self-Employed
+695,Peter Auma,18,35397,10,29/08/2017,Female,Divorced,Engineer,Diploma,Employed
+696,Dennis Chebet,22,29172,6,03/10/2019,Female,Widowed,Trader,Diploma,Unemployed
+697,Eric Kamau,18,76783,10,06/01/2017,Male,Single,Doctor,Certificate,Employed
+698,Joy Nyambura,35,25212,7,07/01/2024,Female,Married,Engineer,Masters Degree,Self-Employed
+699,Caroline Mwangi,18,41290,3,04/09/2016,Female,Widowed,Engineer,Masters Degree,Unemployed
+700,Lydia Cheruiyot,41,84093,8,18/10/2020,Female,Divorced,Mechanic,Bachelor Degree,Employed
+701,David Achieng,23,66040,3,15/07/2015,Male,Married,Trader,Diploma,Employed
+702,Stephen Achieng,37,34869,8,29/05/2024,Female,Divorced,Civil Servant,Certificate,Employed
+703,Lydia Kiprono,41,64900,6,14/04/2021,Male,Widowed,Farmer,Certificate,Employed
+704,Susan Wairimu,33,57992,4,22/09/2024,Male,Divorced,Civil Servant,Certificate,Self-Employed
+705,Michael Auma,45,39270,8,20/07/2022,Male,Widowed,Business Owner,Certificate,Unemployed
+706,Stephen Kamau,36,24256,3,14/03/2020,Female,Widowed,Clerk,Bachelor Degree,Unemployed
+707,David Wanjiku,51,47532,2,30/05/2021,Male,Divorced,Nurse,Certificate,Employed
+708,Stephen Wafula,20,29565,5,21/07/2018,Female,Divorced,Driver,Certificate,Employed
+709,Eric Kibet,30,111821,8,22/05/2023,Female,Married,Engineer,Primary,Employed
+710,Beatrice Mutua,70,41696,5,27/05/2016,Male,Married,Engineer,Diploma,Self-Employed
+711,Faith Wanjiku,37,58182,8,26/02/2016,Male,Single,Accountant,Bachelor Degree,Self-Employed
+712,James Achieng,42,119988,5,31/07/2023,Male,Single,Clerk,Diploma,Unemployed
+713,Joy Mutua,35,44767,5,21/06/2018,Female,Married,Engineer,Bachelor Degree,Self-Employed
+714,Grace Mwangi,51,43361,1,27/05/2024,Female,Divorced,Driver,Diploma,Self-Employed
+715,Alice Nyambura,45,15000,5,07/12/2025,Female,Married,Doctor,Bachelor Degree,Self-Employed
+716,Eric Wairimu,61,42410,8,26/12/2016,Female,Divorced,Civil Servant,Diploma,Self-Employed
+717,Joy Wanjiku,28,62581,8,19/01/2021,Female,Divorced,Accountant,Certificate,Employed
+718,Ann Mwangi,51,35634,1,29/09/2016,Male,Divorced,Trader,Diploma,Employed
+719,Brian Auma,49,66692,8,31/12/2020,Female,Single,Accountant,Certificate,Employed
+720,Joy Mwangi,44,75312,9,11/09/2021,Female,Married,Accountant,Bachelor Degree,Employed
+721,David Mutua,47,77078,3,26/11/2019,Female,Widowed,Nurse,Certificate,Self-Employed
+722,Ruth Mutua,45,64202,9,21/11/2015,Female,Divorced,Clerk,Masters Degree,Self-Employed
+723,Lucy Kiprono,37,28879,7,18/12/2020,Male,Single,Engineer,High School,Employed
+724,Faith Karanja,18,18406,10,01/04/2018,Female,Divorced,Doctor,Bachelor Degree,Employed
+725,Dennis Cheruiyot,28,40750,1,08/07/2020,Male,Single,Mechanic,Primary,Self-Employed
+726,Faith Wafula,38,70626,5,31/01/2017,Male,Widowed,Doctor,Primary,Employed
+727,James Kamau,38,30023,1,11/08/2017,Female,Married,Civil Servant,Diploma,Self-Employed
+728,Lucy Auma,35,51508,6,30/06/2018,Female,Single,Civil Servant,Primary,Employed
+729,Paul Kamau,18,31019,1,17/06/2024,Female,Widowed,Farmer,Bachelor Degree,Employed
+730,Grace Odhiambo,48,33592,5,09/04/2020,Female,Single,Farmer,Masters Degree,Unemployed
+731,David Karanja,47,43638,4,16/10/2017,Male,Married,Driver,Masters Degree,Employed
+732,Faith Kibet,19,45274,4,24/08/2023,Female,Widowed,Clerk,Certificate,Self-Employed
+733,Samuel Njeri,38,57897,1,01/07/2025,Male,Divorced,Driver,Masters Degree,Employed
+734,Dennis Maina,27,59935,1,08/05/2018,Male,Single,Nurse,Masters Degree,Self-Employed
+735,Samuel Mwangi,18,54737,3,14/11/2019,Female,Single,Accountant,High School,Employed
+736,Mercy Omondi,30,54910,8,06/02/2015,Male,Divorced,Farmer,High School,Self-Employed
+737,Caroline Wanjiku,47,27333,10,07/10/2016,Female,Single,Teacher,Certificate,Self-Employed
+738,Kevin Nyambura,40,111505,2,25/03/2022,Male,Widowed,Nurse,Certificate,Employed
+739,Lucy Maina,42,36120,8,06/04/2021,Male,Single,Doctor,Diploma,Employed
+740,Beatrice Kamau,18,48201,5,07/01/2019,Male,Widowed,Doctor,Diploma,Employed
+741,Ann Nyambura,31,53713,8,08/04/2021,Male,Married,Mechanic,Certificate,Self-Employed
+742,Beatrice Karanja,30,49475,5,18/08/2018,Male,Single,Mechanic,High School,Employed
+743,Ann Kiprono,34,53804,9,15/01/2020,Female,Widowed,Teacher,Masters Degree,Self-Employed
+744,David Njeri,27,96312,1,03/09/2020,Female,Married,Civil Servant,Masters Degree,Employed
+745,Susan Nyambura,21,29984,7,17/09/2015,Male,Widowed,Mechanic,High School,Self-Employed
+746,Ann Cheruiyot,50,32917,7,16/11/2021,Female,Single,Farmer,Bachelor Degree,Self-Employed
+747,James Otieno,48,45142,3,22/05/2022,Male,Single,Nurse,Primary,Employed
+748,Dennis Achieng,37,160976,1,11/06/2020,Female,Widowed,Mechanic,Bachelor Degree,Employed
+749,Eric Kiprono,55,85453,1,12/11/2022,Female,Married,Business Owner,Masters Degree,Employed
+750,Brian Odhiambo,44,30036,8,18/10/2015,Male,Widowed,Clerk,Primary,Self-Employed
+751,Lydia Chebet,39,55181,6,18/01/2019,Male,Divorced,Mechanic,Primary,Employed
+752,James Wafula,40,41323,2,27/03/2023,Male,Single,Farmer,Masters Degree,Self-Employed
+753,Lydia Onyango,36,37417,4,04/08/2017,Male,Married,Business Owner,Masters Degree,Unemployed
+754,Grace Nyambura,18,49520,9,16/08/2025,Female,Single,Clerk,Bachelor Degree,Employed
+755,Susan Karanja,31,23566,7,06/01/2019,Male,Married,Engineer,Bachelor Degree,Employed
+756,Michael Cheruiyot,52,40454,3,03/07/2019,Female,Divorced,Civil Servant,Bachelor Degree,Self-Employed
+757,Alice Maina,45,24752,7,22/08/2018,Female,Divorced,Business Owner,High School,Employed
+758,Lydia Odhiambo,34,61027,7,25/04/2021,Female,Divorced,Driver,Diploma,Self-Employed
+759,David Mwangi,19,80076,1,06/10/2025,Female,Single,Mechanic,High School,Employed
+760,Ann Mwangi,53,79700,5,25/12/2024,Male,Married,Civil Servant,Primary,Employed
+761,George Kiprono,23,131347,9,27/08/2023,Male,Single,Teacher,Diploma,Self-Employed
+762,Kevin Kamau,40,44849,5,27/12/2018,Female,Married,Nurse,Certificate,Employed
+763,Ann Wanjiku,31,44459,10,05/02/2024,Female,Married,Doctor,Primary,Employed
+764,Samuel Auma,18,52649,3,11/02/2023,Female,Single,Business Owner,Masters Degree,Self-Employed
+765,Mercy Omondi,35,26994,7,15/05/2018,Male,Single,Civil Servant,Certificate,Employed
+766,George Chebet,47,15000,7,12/11/2024,Male,Married,Doctor,Masters Degree,Employed
+767,Nancy Mwangi,37,41867,7,11/07/2024,Male,Divorced,Mechanic,Primary,Unemployed
+768,Lydia Omondi,62,55814,3,31/07/2018,Female,Married,Engineer,Primary,Employed
+769,Beatrice Onyango,46,75426,8,22/07/2022,Male,Married,Accountant,Certificate,Employed
+770,David Kamau,35,55013,3,26/10/2023,Female,Single,Driver,Bachelor Degree,Employed
+771,Mercy Nyambura,39,124170,7,11/05/2023,Female,Single,Accountant,Bachelor Degree,Employed
+772,Paul Kamau,49,21788,3,15/11/2019,Female,Married,Driver,Diploma,Unemployed
+773,Eric Odhiambo,40,56747,9,25/04/2022,Male,Married,Farmer,Certificate,Self-Employed
+774,Ruth Cheruiyot,18,27951,10,17/09/2023,Male,Single,Clerk,Diploma,Employed
+775,Esther Maina,36,18289,4,01/10/2019,Female,Divorced,Business Owner,Masters Degree,Self-Employed
+776,Paul Wafula,29,47824,3,10/04/2015,Female,Widowed,Business Owner,High School,Unemployed
+777,Mercy Mutua,38,56298,4,10/12/2019,Female,Married,Doctor,Primary,Unemployed
+778,Beatrice Otieno,35,33189,4,05/04/2016,Male,Divorced,Teacher,Certificate,Employed
+779,Lucy Achieng,33,40512,5,12/10/2022,Female,Widowed,Teacher,Certificate,Self-Employed
+780,Beatrice Nyambura,42,114438,4,06/05/2017,Male,Divorced,Mechanic,Diploma,Employed
+781,Beatrice Kamau,43,97157,1,26/12/2021,Female,Single,Trader,High School,Employed
+782,Ann Odhiambo,23,81563,10,04/09/2015,Female,Single,Driver,Masters Degree,Employed
+783,Brian Wanjiku,35,64848,7,07/08/2025,Female,Divorced,Farmer,Primary,Employed
+784,Alice Onyango,41,71108,4,13/04/2018,Female,Single,Civil Servant,Diploma,Employed
+785,Nancy Nyambura,27,171737,2,20/09/2024,Male,Married,Mechanic,Diploma,Employed
+786,Janet Mwangi,38,69615,1,15/04/2021,Male,Divorced,Civil Servant,Diploma,Employed
+787,Beatrice Njeri,62,49221,1,31/05/2019,Female,Divorced,Civil Servant,Masters Degree,Employed
+788,Joy Kibet,48,33840,5,23/05/2018,Male,Divorced,Accountant,Primary,Employed
+789,Lydia Kiprono,18,123014,4,03/08/2025,Male,Divorced,Accountant,Masters Degree,Employed
+790,James Onyango,35,23405,9,16/07/2016,Male,Widowed,Nurse,Bachelor Degree,Employed
+791,Ruth Wafula,32,69782,10,17/09/2016,Female,Widowed,Mechanic,High School,Unemployed
+792,Stephen Kamau,38,59820,10,26/04/2017,Male,Married,Trader,Masters Degree,Employed
+793,Felix Kibet,62,21635,3,28/11/2022,Female,Married,Clerk,Bachelor Degree,Employed
+794,Grace Cheruiyot,39,50253,2,14/04/2025,Male,Married,Civil Servant,High School,Employed
+795,Brian Cheruiyot,43,49587,7,26/02/2023,Female,Divorced,Driver,Masters Degree,Self-Employed
+796,George Kiprono,36,23248,3,21/06/2025,Male,Single,Engineer,High School,Self-Employed
+797,Paul Wairimu,46,22562,10,18/04/2015,Female,Married,Business Owner,High School,Self-Employed
+798,Susan Mwangi,40,23816,6,03/08/2017,Male,Widowed,Engineer,Bachelor Degree,Self-Employed
+799,Nancy Auma,34,48999,6,27/06/2024,Male,Widowed,Driver,Diploma,Employed
+800,Grace Odhiambo,45,43282,4,17/07/2016,Male,Widowed,Teacher,Certificate,Employed
+801,Ruth Mutua,22,70453,4,28/08/2025,Male,Single,Engineer,Diploma,Employed
+802,Nancy Auma,43,75241,6,21/09/2024,Female,Married,Accountant,Diploma,Employed
+803,Mercy Wairimu,32,47113,7,15/09/2023,Female,Widowed,Business Owner,Masters Degree,Employed
+804,Nancy Nyambura,28,60077,9,31/05/2021,Male,Single,Driver,Diploma,Employed
+805,Felix Otieno,46,43970,4,10/04/2024,Female,Single,Mechanic,Diploma,Unemployed
+806,Paul Otieno,21,18733,4,15/10/2020,Female,Widowed,Accountant,Certificate,Self-Employed
+807,George Wafula,18,89725,8,04/09/2023,Male,Widowed,Trader,Bachelor Degree,Self-Employed
+808,Mercy Kibet,42,19000,3,22/04/2025,Female,Widowed,Farmer,Masters Degree,Employed
+809,Faith Njeri,23,75997,10,12/08/2020,Male,Widowed,Accountant,Certificate,Employed
+810,Brian Njeri,19,49988,8,21/01/2020,Male,Widowed,Farmer,Certificate,Employed
+811,Daniel Njeri,33,73997,2,20/08/2018,Male,Single,Doctor,Diploma,Unemployed
+812,Esther Wanjiku,19,161140,9,10/02/2022,Female,Married,Accountant,Bachelor Degree,Employed
+813,Mercy Njeri,57,52188,6,08/04/2019,Male,Married,Engineer,High School,Employed
+814,Daniel Otieno,47,41177,7,17/08/2023,Female,Divorced,Doctor,Diploma,Unemployed
+815,Stephen Njeri,35,85219,2,28/03/2018,Male,Married,Teacher,Bachelor Degree,Self-Employed
+816,Peter Mwangi,33,15000,8,02/08/2023,Female,Widowed,Mechanic,Primary,Employed
+817,Felix Auma,22,60972,4,26/10/2021,Male,Widowed,Driver,Diploma,Employed
+818,James Wairimu,33,63980,10,15/12/2019,Male,Married,Mechanic,Certificate,Employed
+819,Stephen Nyambura,18,55235,4,13/12/2021,Male,Married,Engineer,Primary,Self-Employed
+820,Esther Otieno,32,87084,3,29/04/2022,Male,Divorced,Civil Servant,Primary,Self-Employed
+821,Faith Chebet,46,100258,3,20/07/2015,Male,Divorced,Business Owner,Masters Degree,Employed
+822,Daniel Wairimu,39,92181,10,03/10/2022,Male,Widowed,Doctor,Bachelor Degree,Employed
+823,Janet Otieno,31,46680,2,15/01/2019,Female,Divorced,Civil Servant,Diploma,Employed
+824,James Chebet,46,15000,9,13/03/2024,Male,Divorced,Driver,High School,Employed
+825,Daniel Kiprono,24,25552,6,14/05/2016,Female,Married,Doctor,High School,Employed
+826,Mercy Achieng,52,80204,10,11/11/2021,Male,Widowed,Doctor,Masters Degree,Self-Employed
+827,Janet Wafula,18,32645,7,13/10/2021,Female,Divorced,Mechanic,Bachelor Degree,Employed
+828,Esther Kamau,48,69409,10,27/12/2021,Female,Widowed,Driver,High School,Employed
+829,Nancy Mutua,47,42153,5,28/11/2024,Male,Single,Farmer,Primary,Self-Employed
+830,Stephen Achieng,55,17464,4,19/03/2020,Female,Widowed,Teacher,Certificate,Self-Employed
+831,Lydia Odhiambo,39,30183,1,03/12/2018,Male,Divorced,Trader,Primary,Self-Employed
+832,Ann Kibet,43,34834,9,14/06/2018,Female,Single,Farmer,Masters Degree,Employed
+833,Samuel Onyango,45,19893,10,27/09/2018,Male,Married,Nurse,Certificate,Employed
+834,Samuel Auma,49,79381,8,08/05/2024,Male,Married,Driver,High School,Employed
+835,John Nyambura,61,316776,6,13/01/2022,Female,Widowed,Doctor,Primary,Employed
+836,Michael Wafula,50,89082,10,13/05/2024,Female,Single,Nurse,Bachelor Degree,Employed
+837,Samuel Maina,40,66081,2,08/09/2022,Male,Divorced,Teacher,Certificate,Self-Employed
+838,Stephen Nyambura,32,73567,3,17/03/2019,Female,Married,Business Owner,Primary,Self-Employed
+839,Lucy Wafula,31,25334,6,11/09/2024,Male,Divorced,Accountant,Primary,Employed
+840,Felix Mutua,50,86037,6,28/07/2020,Female,Divorced,Nurse,Bachelor Degree,Employed
+841,Grace Achieng,37,73221,6,23/05/2018,Male,Married,Farmer,Diploma,Employed
+842,Brian Auma,43,35566,9,03/09/2020,Male,Married,Civil Servant,Diploma,Self-Employed
+843,Alice Kibet,34,46959,5,20/03/2023,Female,Married,Farmer,Bachelor Degree,Self-Employed
+844,Kevin Odhiambo,37,64400,1,03/08/2022,Female,Widowed,Doctor,Bachelor Degree,Employed
+845,Brian Wafula,48,69225,1,19/04/2016,Male,Divorced,Driver,Primary,Employed
+846,Michael Wafula,59,50209,1,27/02/2016,Female,Married,Civil Servant,High School,Self-Employed
+847,Ann Kiprono,43,35752,9,27/02/2017,Female,Widowed,Clerk,Primary,Employed
+848,Kevin Njeri,26,41443,5,21/01/2018,Male,Single,Business Owner,Bachelor Degree,Self-Employed
+849,Faith Odhiambo,32,29211,9,06/10/2020,Female,Divorced,Trader,High School,Employed
+850,Daniel Wafula,42,79691,10,30/07/2025,Male,Married,Farmer,Certificate,Self-Employed
+851,Felix Cheruiyot,46,21599,9,16/11/2021,Female,Single,Engineer,Primary,Employed
+852,Felix Otieno,38,33394,2,12/04/2020,Female,Single,Farmer,Diploma,Employed
+853,Grace Wairimu,25,21772,10,25/05/2019,Female,Divorced,Trader,Certificate,Self-Employed
+854,Dennis Nyambura,52,29112,2,02/03/2024,Female,Married,Farmer,Masters Degree,Employed
+855,Faith Karanja,31,17598,5,02/04/2020,Female,Widowed,Nurse,High School,Self-Employed
+856,Alice Wairimu,32,44444,5,11/08/2016,Female,Widowed,Engineer,Masters Degree,Employed
+857,Susan Cheruiyot,39,66241,6,15/04/2025,Female,Widowed,Teacher,Primary,Self-Employed
+858,Faith Maina,23,67008,8,30/04/2020,Female,Married,Trader,Certificate,Employed
+859,Eric Kamau,33,57306,9,11/10/2021,Male,Widowed,Doctor,Primary,Employed
+860,Lydia Wanjiku,31,18014,5,27/08/2018,Female,Widowed,Business Owner,Diploma,Unemployed
+861,Nancy Mutua,38,31098,9,04/09/2017,Male,Widowed,Accountant,Primary,Employed
+862,Dennis Omondi,56,33927,7,27/10/2018,Female,Divorced,Mechanic,Masters Degree,Self-Employed
+863,Grace Wanjiku,18,28065,10,25/08/2017,Female,Single,Business Owner,Bachelor Degree,Employed
+864,Samuel Nyambura,28,32936,2,11/03/2020,Female,Married,Trader,Diploma,Employed
+865,Nancy Achieng,26,26839,10,13/10/2015,Female,Divorced,Driver,Masters Degree,Self-Employed
+866,Mercy Wanjiku,39,62165,4,28/05/2022,Male,Single,Engineer,Masters Degree,Employed
+867,John Nyambura,31,41647,5,03/09/2016,Female,Widowed,Nurse,High School,Employed
+868,Felix Cheruiyot,55,103637,5,23/08/2022,Female,Widowed,Doctor,Certificate,Employed
+869,Eric Mwangi,47,24613,10,01/01/2016,Female,Married,Trader,Primary,Self-Employed
+870,Felix Nyambura,19,85445,1,21/02/2019,Male,Divorced,Farmer,Certificate,Employed
+871,Brian Mutua,50,57693,7,15/09/2024,Female,Divorced,Doctor,Diploma,Unemployed
+872,David Chebet,35,57877,9,22/07/2019,Male,Married,Driver,High School,Employed
+873,Lydia Onyango,50,98889,6,09/02/2017,Female,Married,Trader,Masters Degree,Employed
+874,Kevin Mwangi,38,42044,2,29/05/2016,Male,Married,Doctor,Diploma,Employed
+875,Ruth Kamau,44,47225,2,18/05/2022,Male,Widowed,Driver,Masters Degree,Employed
+876,Janet Chebet,33,63087,10,11/10/2021,Male,Widowed,Mechanic,Diploma,Self-Employed
+877,George Karanja,37,44151,7,11/03/2021,Female,Married,Engineer,Diploma,Employed
+878,Brian Omondi,41,54928,8,12/10/2021,Male,Divorced,Accountant,Bachelor Degree,Employed
+879,Esther Otieno,32,18695,1,18/06/2021,Female,Divorced,Farmer,Bachelor Degree,Self-Employed
+880,Daniel Wanjiku,38,46534,3,26/05/2020,Female,Widowed,Mechanic,Primary,Self-Employed
+881,Felix Wairimu,22,74148,2,13/11/2020,Male,Widowed,Clerk,Masters Degree,Self-Employed
+882,Susan Wanjiku,42,68924,9,11/06/2022,Female,Single,Civil Servant,Bachelor Degree,Employed
+883,Brian Auma,28,32392,8,24/09/2023,Female,Divorced,Accountant,Certificate,Employed
+884,Lucy Wafula,58,40925,5,09/10/2025,Male,Single,Doctor,Bachelor Degree,Self-Employed
+885,Ann Omondi,31,56593,5,28/05/2023,Male,Widowed,Business Owner,High School,Unemployed
+886,Mercy Wafula,42,64313,10,04/06/2021,Male,Divorced,Driver,Primary,Self-Employed
+887,Michael Wanjiku,38,76543,5,03/06/2016,Female,Married,Business Owner,Certificate,Employed
+888,Alice Kiprono,55,73777,1,01/02/2018,Male,Married,Business Owner,Masters Degree,Self-Employed
+889,Susan Karanja,28,50149,6,11/09/2016,Male,Divorced,Doctor,High School,Employed
+890,Grace Kibet,39,77643,1,09/06/2020,Female,Single,Engineer,Bachelor Degree,Employed
+891,George Kamau,28,21404,8,22/06/2025,Female,Widowed,Nurse,Masters Degree,Self-Employed
+892,Beatrice Njeri,51,72020,4,08/12/2019,Female,Single,Clerk,Certificate,Employed
+893,George Achieng,21,74291,1,22/06/2023,Male,Widowed,Accountant,Diploma,Self-Employed
+894,Caroline Nyambura,18,15000,4,19/05/2018,Female,Widowed,Driver,Certificate,Self-Employed
+895,Michael Chebet,31,82104,1,17/08/2016,Female,Widowed,Accountant,Masters Degree,Employed
+896,Michael Otieno,29,49141,2,17/07/2018,Female,Widowed,Business Owner,Masters Degree,Employed
+897,Peter Cheruiyot,32,116562,5,16/08/2024,Female,Single,Trader,Masters Degree,Self-Employed
+898,David Karanja,29,36482,4,20/07/2021,Male,Divorced,Clerk,Masters Degree,Employed
+899,Samuel Nyambura,47,60115,1,06/01/2017,Male,Single,Teacher,Diploma,Self-Employed
+900,Michael Achieng,29,59753,8,05/02/2016,Female,Married,Doctor,Certificate,Employed
+901,Dennis Otieno,24,29874,1,28/10/2017,Male,Single,Business Owner,Masters Degree,Employed
+902,George Odhiambo,18,67487,10,09/01/2025,Male,Single,Farmer,Bachelor Degree,Employed
+903,David Omondi,43,68074,3,16/06/2016,Male,Married,Trader,Certificate,Employed
+904,Susan Wanjiku,24,21633,8,27/03/2020,Female,Widowed,Doctor,Masters Degree,Employed
+905,Paul Cheruiyot,35,29411,5,20/08/2023,Male,Single,Trader,Primary,Employed
+906,David Cheruiyot,21,49444,1,17/04/2019,Female,Divorced,Engineer,Diploma,Self-Employed
+907,Caroline Odhiambo,49,65487,10,12/10/2015,Female,Married,Clerk,Diploma,Self-Employed
+908,Kevin Nyambura,33,127330,7,20/03/2016,Male,Single,Driver,Masters Degree,Self-Employed
+909,Faith Otieno,43,28118,2,26/11/2017,Male,Divorced,Driver,Primary,Employed
+910,Caroline Kamau,25,76595,1,20/01/2025,Male,Widowed,Trader,High School,Employed
+911,Samuel Onyango,49,85056,10,07/11/2022,Male,Widowed,Driver,Diploma,Employed
+912,Alice Wanjiku,34,63258,9,13/07/2019,Male,Single,Accountant,Masters Degree,Employed
+913,Paul Auma,35,40737,2,04/03/2024,Female,Divorced,Clerk,Certificate,Employed
+914,Mercy Wanjiku,20,70257,6,29/06/2019,Female,Single,Driver,Certificate,Employed
+915,Dennis Njeri,21,34931,9,07/04/2022,Male,Widowed,Clerk,High School,Employed
+916,Daniel Onyango,39,64024,2,09/05/2018,Female,Widowed,Farmer,Masters Degree,Employed
+917,Beatrice Odhiambo,18,15867,3,29/11/2019,Male,Married,Teacher,Masters Degree,Employed
+918,Joy Auma,51,92330,7,25/08/2021,Male,Divorced,Driver,Bachelor Degree,Employed
+919,George Karanja,18,49120,1,27/10/2025,Male,Divorced,Teacher,Certificate,Self-Employed
+920,Beatrice Otieno,44,185631,7,01/11/2023,Male,Married,Clerk,Masters Degree,Employed
+921,John Nyambura,26,57138,3,12/11/2020,Male,Single,Teacher,Masters Degree,Employed
+922,Caroline Mwangi,43,30223,8,02/08/2016,Male,Married,Doctor,Masters Degree,Employed
+923,Brian Njeri,48,42583,1,18/06/2016,Female,Single,Driver,Bachelor Degree,Employed
+924,George Omondi,18,57282,2,30/11/2016,Male,Single,Driver,Bachelor Degree,Employed
+925,Nancy Mutua,69,25155,2,18/12/2023,Male,Widowed,Civil Servant,Masters Degree,Self-Employed
+926,David Cheruiyot,24,81059,2,10/08/2022,Male,Divorced,Nurse,Primary,Employed
+927,Grace Cheruiyot,41,140810,2,26/08/2021,Male,Divorced,Engineer,Diploma,Self-Employed
+928,Daniel Maina,42,60054,9,19/11/2016,Male,Widowed,Nurse,Bachelor Degree,Employed
+929,Kevin Achieng,51,33677,10,16/06/2015,Female,Married,Teacher,Diploma,Employed
+930,Brian Mwangi,42,41004,3,27/11/2015,Male,Divorced,Accountant,Masters Degree,Self-Employed
+931,Lucy Auma,28,47187,3,21/01/2024,Male,Married,Clerk,Certificate,Employed
+932,John Chebet,34,86199,4,12/11/2020,Male,Single,Business Owner,High School,Employed
+933,Caroline Wairimu,30,55646,2,16/01/2023,Female,Divorced,Accountant,Primary,Employed
+934,Joy Odhiambo,34,109941,2,03/04/2021,Male,Divorced,Mechanic,Bachelor Degree,Unemployed
+935,John Odhiambo,18,71098,5,17/06/2017,Male,Married,Farmer,High School,Employed
+936,Alice Auma,22,20281,8,07/09/2022,Male,Married,Clerk,Primary,Employed
+937,Stephen Maina,30,15000,5,10/08/2015,Male,Widowed,Trader,Certificate,Self-Employed
+938,Lucy Karanja,53,87623,1,01/12/2021,Male,Single,Mechanic,High School,Employed
+939,Lucy Mwangi,45,24770,8,09/10/2016,Male,Single,Nurse,Masters Degree,Employed
+940,Eric Omondi,41,121516,6,27/12/2019,Female,Married,Doctor,Masters Degree,Employed
+941,Samuel Mutua,43,117417,2,27/01/2025,Female,Married,Farmer,High School,Self-Employed
+942,Ruth Odhiambo,47,71285,7,10/04/2023,Male,Single,Driver,Bachelor Degree,Employed
+943,Mercy Chebet,42,29241,3,07/06/2020,Male,Widowed,Engineer,Diploma,Self-Employed
+944,Kevin Karanja,29,67325,4,10/03/2019,Female,Divorced,Nurse,Certificate,Employed
+945,Mercy Omondi,41,64725,1,05/06/2016,Female,Married,Farmer,Diploma,Unemployed
+946,Ruth Njeri,44,116428,6,22/02/2020,Male,Divorced,Business Owner,High School,Self-Employed
+947,Lucy Wairimu,40,86231,3,08/11/2023,Male,Single,Accountant,Bachelor Degree,Self-Employed
+948,Alice Odhiambo,36,23617,10,26/06/2020,Female,Widowed,Trader,Primary,Self-Employed
+949,Ruth Mutua,27,33148,4,10/03/2023,Female,Widowed,Business Owner,High School,Employed
+950,Janet Omondi,28,32453,3,31/12/2024,Male,Widowed,Teacher,Primary,Employed
+951,Beatrice Kibet,38,84235,1,11/04/2020,Female,Widowed,Driver,Masters Degree,Employed
+952,Faith Karanja,40,36768,8,18/03/2024,Male,Single,Mechanic,Primary,Employed
+953,Beatrice Chebet,44,90975,4,10/10/2022,Male,Divorced,Trader,High School,Self-Employed
+954,James Mwangi,49,25358,8,06/04/2022,Female,Married,Doctor,Diploma,Employed
+955,Eric Omondi,40,68319,1,15/08/2024,Female,Widowed,Engineer,Masters Degree,Employed
+956,Grace Maina,28,34004,8,19/07/2019,Male,Single,Accountant,Masters Degree,Self-Employed
+957,Michael Otieno,43,21584,5,25/09/2018,Female,Divorced,Doctor,Bachelor Degree,Employed
+958,Eric Odhiambo,50,67663,2,30/01/2021,Female,Single,Mechanic,Masters Degree,Self-Employed
+959,Felix Otieno,29,69509,2,30/01/2019,Female,Divorced,Driver,Bachelor Degree,Employed
+960,Esther Maina,26,115941,3,17/06/2015,Male,Married,Engineer,Certificate,Employed
+961,Lydia Achieng,42,19170,8,04/09/2017,Male,Married,Civil Servant,Certificate,Employed
+962,Peter Kibet,23,98597,7,25/01/2025,Female,Single,Farmer,Certificate,Self-Employed
+963,John Auma,34,76048,9,15/11/2018,Male,Widowed,Doctor,Bachelor Degree,Unemployed
+964,George Nyambura,32,72169,5,10/08/2022,Female,Divorced,Clerk,Masters Degree,Employed
+965,Felix Wanjiku,47,70790,4,26/01/2024,Female,Single,Farmer,Diploma,Self-Employed
+966,Grace Wafula,36,36233,2,25/01/2025,Male,Married,Trader,Primary,Employed
+967,Kevin Auma,37,45220,3,26/10/2022,Male,Single,Trader,Diploma,Self-Employed
+968,Susan Nyambura,18,71992,3,15/11/2025,Female,Divorced,Accountant,Diploma,Self-Employed
+969,Stephen Mwangi,45,108810,5,10/04/2023,Male,Single,Teacher,High School,Self-Employed
+970,Michael Cheruiyot,50,164724,7,12/05/2024,Female,Divorced,Driver,Bachelor Degree,Self-Employed
+971,Daniel Kibet,40,91771,9,20/06/2022,Female,Widowed,Trader,Bachelor Degree,Employed
+972,Felix Wafula,59,36487,3,24/06/2016,Female,Married,Driver,Certificate,Employed
+973,Ann Otieno,43,21171,3,20/11/2025,Female,Divorced,Driver,High School,Unemployed
+974,Janet Njeri,35,68616,9,08/12/2021,Female,Married,Engineer,Masters Degree,Employed
+975,Felix Kamau,45,83377,3,08/10/2022,Male,Single,Teacher,Certificate,Employed
+976,Kevin Karanja,37,33128,5,11/06/2021,Female,Married,Nurse,Bachelor Degree,Self-Employed
+977,Mercy Cheruiyot,25,119252,6,06/12/2022,Male,Divorced,Driver,Bachelor Degree,Unemployed
+978,Grace Nyambura,38,22786,5,09/12/2025,Male,Single,Accountant,Diploma,Self-Employed
+979,Kevin Karanja,50,109632,6,14/08/2023,Male,Single,Doctor,Bachelor Degree,Employed
+980,Michael Cheruiyot,42,26550,5,10/12/2025,Female,Divorced,Business Owner,Masters Degree,Employed
+981,Lucy Omondi,44,28914,8,25/08/2016,Female,Single,Doctor,Diploma,Employed
+982,Mercy Kamau,49,65134,9,04/02/2025,Male,Divorced,Teacher,Diploma,Employed
+983,George Mutua,56,81828,8,04/12/2021,Female,Single,Civil Servant,Primary,Self-Employed
+984,Stephen Odhiambo,26,307788,10,26/10/2021,Male,Divorced,Nurse,Primary,Employed
+985,Lydia Karanja,40,24572,2,09/12/2015,Female,Married,Driver,Certificate,Employed
+986,Nancy Kibet,39,77587,1,06/10/2021,Female,Widowed,Engineer,Masters Degree,Employed
+987,Ruth Maina,32,44779,7,29/07/2024,Female,Single,Trader,Certificate,Employed
+988,Ann Karanja,28,44828,9,10/12/2018,Male,Married,Doctor,Diploma,Self-Employed
+989,Ruth Karanja,24,71226,5,26/04/2023,Male,Widowed,Doctor,Diploma,Self-Employed
+990,George Omondi,36,55666,10,25/07/2016,Male,Married,Nurse,Certificate,Self-Employed
+991,Alice Kibet,48,33558,6,28/04/2020,Male,Widowed,Farmer,Primary,Unemployed
+992,Stephen Kiprono,41,51270,7,05/08/2019,Male,Widowed,Doctor,Bachelor Degree,Employed
+993,Janet Kamau,31,43569,4,21/06/2023,Male,Widowed,Trader,Bachelor Degree,Unemployed
+994,Mercy Wafula,42,58986,10,02/07/2020,Female,Widowed,Mechanic,Masters Degree,Unemployed
+995,Joy Mwangi,35,31321,1,13/03/2020,Male,Divorced,Trader,Masters Degree,Employed
+996,Stephen Auma,30,32115,2,10/05/2024,Female,Widowed,Engineer,Diploma,Employed
+997,Daniel Mutua,32,41318,1,03/03/2025,Male,Divorced,Driver,Primary,Employed
+998,Beatrice Maina,18,37134,10,19/09/2021,Female,Widowed,Trader,Masters Degree,Self-Employed
+999,Caroline Achieng,23,26232,6,10/09/2022,Male,Divorced,Engineer,Bachelor Degree,Employed
+1000,Kevin Cheruiyot,33,34610,8,28/08/2015,Male,Divorced,Engineer,Primary,Employed
